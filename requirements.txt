@@ -1,0 +1,50 @@
+# ==========================================
+# 信贷风险决策引擎 - 项目依赖清单 (requirements.txt)
+# ==========================================
+
+# 1. 数据处理 (Data Processing)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 2. 可视化 (Visualization)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# 3. 机器学习 (Machine Learning)
+scikit-learn>=1.3.0
+lightgbm>=4.0.0
+xgboost>=2.0.0
+catboost>=1.2.0
+
+# 4. 特征工程 (Feature Engineering)
+optbinning>=0.19.0
+
+# 5. 超参调优 (Hyperparameter Optimization)
+optuna>=3.3.0
+
+# 6. 模型解释 (Model Explainability)
+shap>=0.42.0
+
+# 7. 配置管理 (Configuration Management)
+pyyaml>=6.0
+
+# 8. API服务 (API Service)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# 9. 看板 (Dashboard)
+streamlit>=1.28.0
+
+# 10. 不平衡处理 (Imbalanced Learning)
+imbalanced-learn>=0.11.0
+
+# 11. 统计分析 (Statistics)
+scipy>=1.11.0
+statsmodels>=0.14.0
+
+# 12. 测试框架 (Testing)
+pytest>=7.4.0
+
+# 13. 数据分析与进度条 (Data Analysis & Utilities)
+tqdm>=4.66.0

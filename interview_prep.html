@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinRisk AI - 工业级信贷风控决策引擎 | 终极面试通关与知识体系全景大屏</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- KaTeX CSS & JS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ]
+    });"></script>
+
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-secondary: #111827;
+      --bg-tertiary: #1f2937;
+      --bg-glass: rgba(17, 24, 39, 0.85);
+      
+      --border-subtle: #1e293b;
+      --border-strong: #334155;
+      
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      
+      --accent-primary: #3b82f6;
+      --accent-primary-hover: #60a5fa;
+      --accent-success: #10b981;
+      --accent-warning: #f59e0b;
+      --accent-danger: #ef4444;
+      --accent-purple: #a855f7;
+      
+      --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+      --card-shadow-hover: 0 12px 20px -3px rgba(0, 0, 0, 0.6), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+      
+      --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', Consolas, monospace;
+    }
+
+    [data-theme='light'] {
+      --bg-primary: #f8fafc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f1f5f9;
+      --bg-glass: rgba(255, 255, 255, 0.85);
+      
+      --border-subtle: #e2e8f0;
+      --border-strong: #cbd5e1;
+      
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      
+      --accent-primary: #2563eb;
+      --accent-primary-hover: #1d4ed8;
+      --accent-success: #059669;
+      --accent-warning: #d97706;
+      --accent-danger: #dc2626;
+      --accent-purple: #7c3aed;
+
+      --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --card-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    /* Top Sticky Header */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: var(--bg-glass);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0.75rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--accent-primary);
+    }
+    .header-tag {
+      background: var(--accent-purple);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      text-transform: uppercase;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* Theme Toggle */
+    .theme-toggle-btn {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.2s;
+    }
+    .theme-toggle-btn:hover {
+      background: var(--border-subtle);
+    }
+
+    /* Progress Tracker Bar */
+    .study-progress-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1rem 1.5rem;
+      margin: 1.5rem auto 0;
+      max-width: 1440px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--bg-tertiary);
+      border-radius: 9999px;
+      overflow: hidden;
+      position: relative;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent-primary), var(--accent-success));
+      width: 0%;
+      transition: width 0.4s ease;
+    }
+    .progress-text {
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Main Grid Layout */
+    .portal-container {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr) 300px;
+      gap: 1.5rem;
+      max-width: 1440px;
+      margin: 1.5rem auto;
+      padding: 0 1.5rem 3rem;
+    }
+
+    /* Left Sidebar Navigation */
+    .toc-sidebar {
+      position: sticky;
+      top: 5rem;
+      height: calc(100vh - 6.5rem);
+      overflow-y: auto;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.25rem 0.75rem;
+    }
+    .toc-sidebar h4 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      padding: 0 0.5rem 0.75rem;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 0.5rem;
+    }
+    .toc-link {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 0.75rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      border-radius: 8px;
+      transition: all 0.2s;
+      margin-bottom: 0.25rem;
+    }
+    .toc-link:hover {
+      color: var(--text-primary);
+      background: var(--bg-tertiary);
+    }
+    .toc-link.active {
+      color: var(--accent-primary);
+      background: rgba(59, 130, 246, 0.12);
+      font-weight: 600;
+    }
+
+    /* Main Content Area */
+    .main-content {
+      min-width: 0;
+    }
+
+    /* Tab Navigation */
+    .nav-tabs {
+      display: flex;
+      gap: 0.5rem;
+      padding: 0.375rem;
+      background: var(--bg-tertiary);
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 1.5rem;
+      overflow-x: auto;
+    }
+    .nav-tab-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.625rem 1.25rem;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .nav-tab-btn:hover { color: var(--text-primary); }
+    .nav-tab-btn.active {
+      background: var(--bg-secondary);
+      color: var(--accent-primary);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Section Containers */
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; animation: fadeIn 0.3s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .kpi-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.25rem;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .kpi-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--card-shadow-hover);
+    }
+    .kpi-accent {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+    }
+    .kpi-title { font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; margin-bottom: 0.4rem; }
+    .kpi-value { font-size: 1.5rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.2rem; }
+    .kpi-sub { font-size: 0.8rem; color: var(--accent-success); font-weight: 500; }
+
+    /* Formula Cards Grid */
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .formula-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.25rem;
+      box-shadow: var(--card-shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .formula-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+    }
+    .formula-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent-primary);
+      text-transform: uppercase;
+    }
+    .formula-body {
+      background: var(--bg-tertiary);
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+      text-align: center;
+      overflow-x: auto;
+    }
+    .formula-explain {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Q&A Accordion Items */
+    .qa-search-box {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      background: var(--bg-secondary);
+      padding: 0.75rem 1.25rem;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+    }
+    .qa-search-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .qa-item {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      margin-bottom: 0.75rem;
+      overflow: hidden;
+      transition: all 0.2s;
+    }
+    .qa-item[open] {
+      border-color: var(--accent-primary);
+      box-shadow: var(--card-shadow);
+    }
+    .qa-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 1.25rem;
+      cursor: pointer;
+      user-select: none;
+      list-style: none;
+    }
+    .qa-header::-webkit-details-marker { display: none; }
+    .qa-title-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .qa-question {
+      font-weight: 600;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+    .qa-badges {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .badge-easy { background: rgba(16, 185, 129, 0.15); color: #10b981; }
+    .badge-medium { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+    .badge-hard { background: rgba(239, 68, 68, 0.15); color: #ef4444; }
+    .badge-killer { background: rgba(168, 85, 247, 0.15); color: #a855f7; }
+
+    .qa-body {
+      padding: 1.25rem;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      line-height: 1.7;
+      background: var(--bg-tertiary);
+    }
+    .qa-body strong { color: var(--text-primary); }
+    .qa-body ul, .qa-body ol { margin-left: 1.5rem; margin-top: 0.5rem; margin-bottom: 0.5rem; }
+    .qa-body li { margin-bottom: 0.4rem; }
+
+    /* Code Block */
+    .code-block {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: #e2e8f0;
+      overflow-x: auto;
+      margin: 0.75rem 0;
+    }
+
+    /* Right Sidebar */
+    .right-sidebar {
+      position: sticky;
+      top: 5rem;
+      height: calc(100vh - 6.5rem);
+      overflow-y: auto;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .right-sidebar h4 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 1rem;
+    }
+    .quick-metric-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .quick-metric-label { color: var(--text-secondary); }
+    .quick-metric-val { font-weight: 700; color: var(--text-primary); font-family: var(--font-mono); }
+
+    /* Table Styles */
+    .styled-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.85rem;
+      background: var(--bg-secondary);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .styled-table th, .styled-table td {
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--border-subtle);
+      text-align: left;
+    }
+    .styled-table th {
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+    .styled-table tr:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    @media (max-width: 1200px) {
+      .portal-container { grid-template-columns: 220px minmax(0, 1fr); }
+      .right-sidebar { display: none; }
+    }
+    @media (max-width: 768px) {
+      .portal-container { display: flex; flex-direction: column; }
+      .toc-sidebar { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="top-header">
+    <div class="header-logo">
+      <span>🏦 FinRisk AI</span>
+      <span class="header-tag">Basel III & IFRS 9 Certified</span>
+    </div>
+    <div class="header-actions">
+      <button class="theme-toggle-btn" onclick="toggleTheme()">
+        <span id="themeIcon">🌓</span> <span id="themeText">切换主题</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Global Progress Tracker -->
+  <div class="study-progress-card">
+    <div>
+      <div style="font-size: 1.1rem; font-weight: 700; color: var(--text-primary);">🎯 面试通关掌握度进度条</div>
+      <div style="font-size: 0.85rem; color: var(--text-muted);" id="progressDetail">已掌握 0 / 20 个核心高频考点</div>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressBar"></div>
+    </div>
+    <div class="progress-text" id="progressPercentage" style="color: var(--accent-primary); font-size: 1.2rem;">0%</div>
+  </div>
+
+  <!-- Main Container -->
+  <div class="portal-container">
+    
+    <!-- Left Navigation TOC -->
+    <aside class="toc-sidebar">
+      <h4>📑 知识体系导航</h4>
+      <a href="#tab-overview" class="toc-link active" onclick="switchTab('tab-overview', this)">🏗️ 架构与全景</a>
+      <a href="#tab-formulas" class="toc-link" onclick="switchTab('tab-formulas', this)">📐 核心数学公式</a>
+      <a href="#tab-round1" class="toc-link" onclick="switchTab('tab-round1', this)">⚔️ 一面：特征与算法</a>
+      <a href="#tab-round2" class="toc-link" onclick="switchTab('tab-round2', this)">🏛️ 二面：巴塞尔精算</a>
+      <a href="#tab-round3" class="toc-link" onclick="switchTab('tab-round3', this)">📈 业务面：策略中台</a>
+      <a href="#tab-killer" class="toc-link" onclick="switchTab('tab-killer', this)">💥 压力面与高难陷阱</a>
+      <a href="#tab-metrics" class="toc-link" onclick="switchTab('tab-metrics', this)">📊 核心量化对账表</a>
+      <a href="#tab-pitch" class="toc-link" onclick="switchTab('tab-pitch', this)">🎤 简历话术与 Pitch</a>
+    </aside>
+
+    <!-- Center Main Content -->
+    <main class="main-content">
+      
+      <!-- Top Tab Switcher -->
+      <nav class="nav-tabs">
+        <button class="nav-tab-btn active" onclick="switchTab('tab-overview', this)">🏗️ 架构全景</button>
+        <button class="nav-tab-btn" onclick="switchTab('tab-formulas', this)">📐 核心数学</button>
+        <button class="nav-tab-btn" onclick="switchTab('tab-round1', this)">⚔️ 技术一面</button>
+        <button class="nav-tab-btn" onclick="switchTab('tab-round2', this)">🏛️ 技术二面</button>
+        <button class="nav-tab-btn" onclick="switchTab('tab-round3', this)">📈 业务主管面</button>
+        <button class="nav-tab-btn" onclick="switchTab('tab-killer', this)">💥 压力陷阱题</button>
+        <button class="nav-tab-btn" onclick="switchTab('tab-metrics', this)">📊 量化对账</button>
+        <button class="nav-tab-btn" onclick="switchTab('tab-pitch', this)">🎤 黄金话术</button>
+      </nav>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 1: 架构与项目全景 -->
+      <!-- ========================================================================= -->
+      <section id="tab-overview" class="tab-pane active">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">🏗️ 项目全景定位与工业级架构</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+          基于 <strong>134.4 万笔真实成熟信贷样本（42.4 亿美元发放规模）</strong>，打造贯穿“数据清洗 $\to$ MIP最优分箱 $\to$ 白盒评分卡 (Champion) $\to$ GBDT赛马 (Challenger) $\to$ TreeSHAP可解释性 $\to$ 巴塞尔PD/LGD/EAD计量 $\to$ RAROC风险定价与授信策略 $\to$ MLOps稳定性监控 $\to$ Streamlit管理驾驶舱”的端到端数字化风控中枢。
+        </p>
+
+        <!-- KPI Cards -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-accent" style="background: var(--accent-primary);"></div>
+            <div class="kpi-title">全量真实样本</div>
+            <div class="kpi-value">134.4 万</div>
+            <div class="kpi-sub">82.6W Train / 29.3W Valid / 22.5W OOT</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-accent" style="background: var(--accent-success);"></div>
+            <div class="kpi-title">最优 GBDT AUC</div>
+            <div class="kpi-value">0.7163</div>
+            <div class="kpi-sub">OOT 跨期 0.7041 (超越评分卡 2.3%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-accent" style="background: var(--accent-warning);"></div>
+            <div class="kpi-title">IFRS 9 预期损失拨备</div>
+            <div class="kpi-value">$450.50 M</div>
+            <div class="kpi-sub">42.4 亿美元资产盘 / 组合 EL 10.62%</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-accent" style="background: var(--accent-purple);"></div>
+            <div class="kpi-title">决策响应延迟</div>
+            <div class="kpi-value">14.95 ms</div>
+            <div class="kpi-sub">P50 极速推理 / QPS 66.6 Req/s</div>
+          </div>
+        </div>
+
+        <div class="formula-card" style="margin-top: 1rem;">
+          <h3 style="margin-bottom: 0.75rem; color: var(--text-primary);">🌐 8 大 Phase 全流程演进地图</h3>
+          <table class="styled-table">
+            <thead>
+              <tr><th>阶段</th><th>核心技术与工程攻坚</th><th>产出成果与落地标准</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Phase 1 (Step 1~5)</strong></td><td>信贷全生命周期、T0 可知性数据泄露排查、时间截断切分</td><td>清洗出 103 个纯净可用特征，严密排除 48 个贷后/内生性泄露变量</td></tr>
+              <tr><td><strong>Phase 2 (Step 6~9)</strong></td><td>EDA诊断、15个业务衍生特征、MIP最优分箱、自然分布无偏验证</td><td>4 轮严苛筛选出 24 维黄金特征；实证证明 SMOTE 破坏 PD 校准</td></tr>
+              <tr><td><strong>Phase 3 (Step 10~13)</strong></td><td>WOE 逻辑回归评分卡 (Base 758分)、7大评估、Top 4 拒绝原因码</td><td>Valid AUC 0.6961, KS 28.15%；实现微秒级查表与博弈论负向等价归因</td></tr>
+              <tr><td><strong>Phase 4 (Step 14~16)</strong></td><td>LightGBM/XGBoost/CatBoost 赛马、Optuna TPE 调优、TreeSHAP 解释</td><td>最优 LightGBM OOT AUC 跨越 0.7041；TreeSHAP 破解黑盒因果交互</td></tr>
+              <tr><td><strong>Phase 5 (Step 17~20)</strong></td><td>保序校准 PD、Two-Stage Hurdle LGD、EAD 衰减、巴塞尔 RWA 计量</td><td>42.4 亿美元资产 IFRS 9 拨备 $450.5M，巴塞尔 RWA $3,908.97M</td></tr>
+              <tr><td><strong>Phase 6 (Step 21~23)</strong></td><td>前置硬卡、双切点利润最大化、RAROC 风险定价、DAG 决策流水线</td><td>Champion 平衡策略创利 $171.03M；单笔决策 P50 延迟 14.95ms</td></tr>
+              <tr><td><strong>Phase 7 (Step 24~26)</strong></td><td>PSI/CSI 跨期稳定性监控大屏、Streamlit 智能风控管理驾驶舱</td><td>评分卡 PSI 0.0176 极稳；四合一交互大屏支撑毫秒级实时试算</td></tr>
+              <tr><td><strong>Phase 8 (Step 28~29)</strong></td><td>STAR 黄金简历模板、70+ 面试高频攻防题库与量化对账白皮书</td><td>打造斩获大厂算法/银行金科/消金策略 Offer 的终极求职底牌</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 2: 核心数学公式速查 -->
+      <!-- ========================================================================= -->
+      <section id="tab-formulas" class="tab-pane">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">📐 核心数学公式与精算模型速查</h2>
+        <div class="formula-grid">
+          
+          <!-- Formula 1 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">评分卡刻度推导</span></div>
+            <div class="formula-body">$$\text{Score} = A - B \ln(\text{Odds}), \quad B = \frac{\text{PDO}}{\ln(2)}, \quad A = \text{Base} + B \ln(\text{Odds}_0)$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>将对数几率 $\ln(\text{Odds})$ 线性映射到整数标准分（Base 600分/Odds 50:1/PDO 20分 $\implies B=28.85, A=712.88$）。</div>
+          </div>
+
+          <!-- Formula 2 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">WOE 与 IV 信息值</span></div>
+            <div class="formula-body">$$\text{WOE}_i = \ln\left( \frac{\text{Bad}_i / \text{Bad}_{\text{tot}}}{\text{Good}_i / \text{Good}_{\text{tot}}} \right), \quad \text{IV} = \sum (\text{Bad}\% - \text{Good}\%) \cdot \text{WOE}_i$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>IV 是衡量特征风险区分度的对称化 KL 散度。IV &lt; 0.02 淘汰，0.1~0.3 中等，0.3~0.5 黄金，&gt;0.5 疑似数据泄露。</div>
+          </div>
+
+          <!-- Formula 3 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">巴塞尔 Vasicek ASRF 资本公式</span></div>
+            <div class="formula-body">$$\text{WCPD} = \Phi\left( \frac{\Phi^{-1}(\text{PD}) + \sqrt{\rho}\Phi^{-1}(0.999)}{\sqrt{1-\rho}} \right), \quad K = \text{LGD} \cdot [\text{WCPD} - \text{PD}]$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>单因子模型推导 99.9% 极端危机下的最坏违约率（WCPD）。非预期损失 $K$ 乘以 12.5 即为风险加权资产 RWA。</div>
+          </div>
+
+          <!-- Formula 4 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">预期损失 (Expected Loss)</span></div>
+            <div class="formula-body">$$\text{EL} = \text{PD} \times \text{LGD} \times \text{EAD}, \quad \text{ECL} = \sum_{t=1}^T \frac{\text{PD}_t \times \text{LGD}_t \times \text{EAD}_t}{(1 + \text{EIR})^t}$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>三要素相乘构成信贷常态经营预期损失，直接通过 IFRS 9 拨备冲减利润并在贷款利率中加价转嫁。</div>
+          </div>
+
+          <!-- Formula 5 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">RAROC 保本风险定价</span></div>
+            <div class="formula-body">$$\text{Approved APR} = \text{FTP} + \text{OPEX} + \text{EL\%} + r_{\text{target}} \times K(\text{PD}, \text{LGD})$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>贷款利率四大成本堆叠（资金成本 3.5% + 运营成本 1.5% + 预期损失率 + 12% 目标资本回报率 × 资本占用）。</div>
+          </div>
+
+          <!-- Formula 6 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">群体稳定性指标 (PSI)</span></div>
+            <div class="formula-body">$$\text{PSI}(A, E) = D_{\text{KL}}(A \parallel E) + D_{\text{KL}}(E \parallel A) = \sum (A_i - E_i) \cdot \ln\left( \frac{A_i}{E_i} \right) \ge 0$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>对称化 KL 散度度量实际分布 $A$ 与期望分布 $E$ 的偏离度。&lt;0.10 极稳（绿），0.10~0.25 预警（黄），&gt;0.25 严重漂移（红）。</div>
+          </div>
+
+          <!-- Formula 7 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">Shapley 值与 TreeSHAP</span></div>
+            <div class="formula-body">$$\phi_i = \sum_{S \subseteq N \setminus \{i\}} \frac{|S|!(|N|-|S|-1)!}{|N|!} \Big[ v(S \cup \{i\}) - v(S) \Big]$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>博弈论唯一满足局部准确性、对称性、虚拟性、可加性四大公理的特征边际贡献分配算法。TreeSHAP 将复杂度降至多项式级。</div>
+          </div>
+
+          <!-- Formula 8 -->
+          <div class="formula-card">
+            <div class="formula-card-header"><span class="formula-tag">Optuna TPE 期望提升度</span></div>
+            <div class="formula-body">$$\text{EI}(x) = \frac{C}{\gamma + (1-\gamma) \frac{g(x)}{\ell(x)}} \iff \arg\max_x \frac{\ell(x)}{g(x)}$$</div>
+            <div class="formula-explain"><strong>物理含义：</strong>将超参分为前 15% 优秀分布 $\ell(x)$ 与其余平庸分布 $g(x)$，通过最大化似然比实现快速高效寻优。</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 3: 技术一面（特征工程与算法） -->
+      <!-- ========================================================================= -->
+      <section id="tab-round1" class="tab-pane">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">⚔️ 技术一面：特征工程、数据清洗与核心算法攻防</h2>
+        
+        <div class="qa-search-box">
+          <input type="text" class="qa-search-input" placeholder="🔍 搜索一面考点（如：WOE、SMOTE、VIF、时间截断、MIP...）" oninput="filterQA(this.value, 'tab-round1')">
+        </div>
+
+        <details class="qa-item" data-id="q1">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q1')">
+              <span class="qa-question">Q1: 为什么信贷风控必须使用时间截断（Time-based Split）划分 OOT，而严禁使用随机 K-Fold？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-medium">高频核心</span><span class="badge badge-easy">数据工程</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>答题框架与满分回答：</strong>
+            <ol>
+              <li><strong>信贷业务的非平稳性与宏观经济周期漂移</strong>：信贷客群分布随时间推移不断发生“概念漂移（Concept Drift）”与“协变量漂移（Covariate Drift）”。如果使用随机交叉验证，训练集和验证集混入了同一时间段的未来样本，会虚假抬高评估指标（乐观偏倚），无法检验模型抵御未来经济周期波动的能力；</li>
+              <li><strong>防范时间序列未来信息穿越（Temporal Leakage）</strong>：在实际生产中，模型永远是用历史放款数据训练，去预测未来进件客户。只有按时间划分为 82.6W Train (2007-2015)、29.3W Valid (2016) 和 22.5W OOT 跨期测试集 (2017-2018)，才能真实反映模型上线后的衰减速率；</li>
+              <li><strong>本项目实测数据佐证</strong>：我们的评分卡在 Train 上 AUC 0.7076，Valid 上 0.6956，在跨越两年的 OOT 上仍达 0.6814（KS 26.20%），衰减仅 2.0%，证明了极强的跨周期鲁棒性。</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q2">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q2')">
+              <span class="qa-question">Q2: WOE 编码的数学本质是什么？为什么评分卡中 WOE 编码后逻辑回归系数理论上接近 1.0？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-hard">数学推导</span><span class="badge badge-medium">评分卡底层</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>数学推导与原理解析：</strong>
+            <p>WOE 定义为：$\text{WOE}_i = \ln \left( \frac{\text{Bad}_i / \text{Bad}_{\text{tot}}}{\text{Good}_i / \text{Good}_{\text{tot}}} \right)$。</p>
+            <p>根据贝叶斯定理展开单箱内的对数几率 $\ln(\text{Odds}_i)$：</p>
+            <div class="code-block">$$\ln(\text{Odds}_i) = \ln\left( \frac{P(Y=1 \mid X \in B_i)}{P(Y=0 \mid X \in B_i)} \right) = \text{WOE}_i + \ln\left( \frac{P(Y=1)}{P(Y=0)} \right)$$</div>
+            <p><strong>核心结论：</strong>单箱的对数几率恰好等于 $\text{WOE}_i$ 加上全局样本对数几率常数项。因此，WOE 编码直接将非线性的原始特征转换成了与目标对数几率呈<strong>严格线性关系</strong>的变量！如果单变量无共线性，逻辑回归拟合出的斜率理论上严格为 1.0。这是评分卡能够完美拆解为标准加减分卡片的数学基石。</p>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q3">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q3')">
+              <span class="qa-question">Q3: 为什么银行风控严禁在评分卡中滥用 SMOTE 过采样？对资本计提有什么灾难性后果？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-killer">必杀避坑题</span><span class="badge badge-hard">巴塞尔红线</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>工业界底层认知与严密论证：</strong>
+            <ol>
+              <li><strong>概率严重失真导致资本金计提虚高</strong>：真实消费贷坏账率约为 10%~20%（本项目训练集 18.43%）。若使用 SMOTE 强行平衡至 1:1，模型输出的预测概率均值会直接飙升至 50% 附近。根据巴塞尔协议，高额 PD 将导致银行必须计提数倍的法定拨备（Provision）与核心资本，造成大量资金被无效冻结，直接摧毁银行 ROE！</li>
+              <li><strong>征信流形非凸性与虚假样本污染</strong>：征信数据存在严格业务规则，SMOTE 在高维离散 WOE 空间进行线性插值，会凭空合成出“高收入但负债低却违约”的虚假违约客户，破坏特征流形结构；</li>
+              <li><strong>排序能力（AUC/KS）毫无提升</strong>：我们在 29.3 万真实验证集上的对比实验表明：SMOTE 的 AUC (0.6955) 与自然分布 (0.6956) 差异小于 0.0001，但 Brier Score 严重恶化（0.1684 vs 0.1659），预测均值失真至 30.32%。因此风控标准做法是保持自然分布训练，通过后端 Cutoff 调整决策。</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q4">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q4')">
+              <span class="qa-question">Q4: 评分卡的“四轮变量筛选法”具体包含哪四轮？剔除逻辑是什么？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-easy">标准流程</span><span class="badge badge-medium">变量筛选</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>四轮筛选漏斗标准规范：</strong>
+            <ol>
+              <li><strong>第一轮：IV 单变量区分度粗筛</strong>：保留 $\text{IV} \ge 0.02$ 且 $\text{IV} \le 1.0$ 的特征，剔除预测力过弱的噪声变量以及疑似数据泄露的超高 IV 变量（本项目 97 个初始变量淘汰 58 个，剩 39 个）；</li>
+              <li><strong>第二轮：两两相关性截断（Correlation Filtering）</strong>：计算 Pearson/Spearman 矩阵，当两变量相关系数 $|r| > 0.70$ 时，贪心保留 IV 更高者，淘汰冗余变量（如 `loan_to_income` 胜出淘汰 `installment_to_income`，剩 24 个）；</li>
+              <li><strong>第三轮：共线性诊断（VIF 迭代剔除）</strong>：要求所有特征 $\text{VIF} \le 5.0$（严格）或 $\le 10.0$（宽松），消除多变量线性相关；</li>
+              <li><strong>第四轮：业务单调性与合规性审查</strong>：强制要求分箱 WOE 随原始变量严格单调递增/递减，且逻辑回归回归系数全为负数（$\beta_j &lt; 0$），无业务逻辑翻转。最终锁定 24 维入模变量。</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q5">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q5')">
+              <span class="qa-question">Q5: TreeSHAP 与传统 Feature Importance（Gain/Split）相比，核心优势是什么？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-medium">可解释性</span><span class="badge badge-hard">博弈论</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>对比分析与三大优势：</strong>
+            <ol>
+              <li><strong>具备方向性（Positivity vs Negativity）</strong>：传统 Gain 只能告诉特征重要，无法说明该特征取值是“推高违约风险”还是“降低违约风险”；SHAP 自带正负方向，红色高值点导致正向 SHAP 即推高风险；</li>
+              <li><strong>严格一致性与公理证明（Consistency & Efficiency）</strong>：传统 Gain 存在“模型变更偏倚”（当模型对特征 A 依赖增加时，计算出的 Gain 反而可能下降）；TreeSHAP 严格满足 Shapley 值的四大公理，总贡献精确等于模型预测值与均值之差（$\sum \phi_i = f(x) - \mathbb{E}[f(x)]$）；</li>
+              <li><strong>打通宏观全局与微观单笔决策瀑布</strong>：既能绘制全量特征蜂窝图（Beeswarm Plot），又能针对单笔进件绘制瀑布图（Waterfall Plot），实现高危拒贷的精准合规归因。</li>
+            </ol>
+          </div>
+        </details>
+      </section>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 4: 技术二面（巴塞尔协议与量化精算） -->
+      <!-- ========================================================================= -->
+      <section id="tab-round2" class="tab-pane">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">🏛️ 技术二面：巴塞尔新资本协议、IRB 内部评级与 IFRS 9 精算</h2>
+
+        <div class="qa-search-box">
+          <input type="text" class="qa-search-input" placeholder="🔍 搜索二面考点（如：Vasicek、WCPD、LGD双峰、EAD衰减、RAROC、NIM...）" oninput="filterQA(this.value, 'tab-round2')">
+        </div>
+
+        <details class="qa-item" data-id="q6">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q6')">
+              <span class="qa-question">Q6: 详细解释预期损失 (EL) 与非预期损失 (UL) 的区别，银行分别用什么工具来抵御？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-hard">资本精算</span><span class="badge badge-easy">巴塞尔底座</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>银行破产防御三道防线体系：</strong>
+            <ol>
+              <li><strong>预期损失（Expected Loss, EL）</strong>：信贷组合在正常经营年份下的统计平均损失：$\text{EL} = \text{PD} \times \text{LGD} \times \text{EAD}$；通过<strong>计提减值拨备（Provisions / IFRS 9 ECL）</strong>直接冲减当期利润，并在贷款定价中通过利差（APR 加价）转嫁给借款人；</li>
+              <li><strong>非预期损失（Unexpected Loss, UL）</strong>：在 99.9% 极端危机置信度下，实际损失偏离统计均值的尾部波动幅度（$\text{UL} = \text{VaR}_{99.9\%} - \text{EL}$）；由<strong>法定资本金（8% 核心一级资本与经济资本）</strong>来吸收，防止银行资不抵债破产；</li>
+              <li><strong>本项目量化对账</strong>：在 29.3 万笔资产（$4.24B 发放规模）上，我们计量出 IFRS 9 基准 ECL 拨备为 <strong>$450.50M (10.62%)</strong>，巴塞尔 99.9% RWA 为 <strong>$3,908.97M</strong>，核心一级资本占用为 <strong>$312.72M</strong>。</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q7">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q7')">
+              <span class="qa-question">Q7: 什么是 PIT PD 与 TTC PD？两者在业务应用和监管要求上有何本质区别？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-medium">监管合规</span><span class="badge badge-hard">周期调整</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>概念深度对比：</strong>
+            <table class="styled-table">
+              <thead><tr><th>维度</th><th>PIT (Point-in-Time 时点型 PD)</th><th>TTC (Through-the-Cycle 跨周期型 PD)</th></tr></thead>
+              <tbody>
+                <tr><td><strong>定义</strong></td><td>反映当前特定宏观经济环境下的即时违约概率</td><td>反映穿越完整经济周期的长期中心趋势平均违约率</td></tr>
+                <tr><td><strong>波动特征</strong></td><td>随宏观经济繁荣而下降、随危机而剧烈上升</td><td>平滑稳定，剔除短期经济波动，抗顺周期性强</td></tr>
+                <tr><td><strong>应用场景</strong></td><td><strong>贷前实时准入、千人千面风险定价、贷中预警</strong></td><td><strong>巴塞尔资本计量 (RWA)、法定资本充足率、IFRS 9 跨期计提</strong></td></tr>
+                <tr><td><strong>为什么不用 PIT 算资本</strong></td><td colspan="2">若直接用 PIT 算监管资本，经济繁荣时资本要求极低引发过度放贷，危机时资本要求暴增导致银行被动抽贷惜贷，引发灾难性<strong>“顺周期信贷挤兑”</strong>！</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q8">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q8')">
+              <span class="qa-question">Q8: 为什么 LGD 呈双峰分布（Bimodal）？Two-Stage Hurdle 模型是如何解决这一问题的？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-hard">高级建模</span><span class="badge badge-medium">损失率</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>双峰机理与两阶段 Hurdle 架构：</strong>
+            <ol>
+              <li><strong>LGD 双峰机理</strong>：无抵押信用贷在违约结清后，一部分客户通过催收/协商全额还清（LGD 接近 0%~20%），另一部分客户彻底失联/恶性坏账（LGD 接近 80%~100%），形成典型的 0-1 膨胀双峰分布；</li>
+              <li><strong>传统 OLS 线性回归的两大缺陷</strong>：预测值容易跑出 [0, 1] 物理区间，且回归均值会暴力折中在 60% 附近，导致极端重度损失和轻度损失严重失真；</li>
+              <li><strong>Two-Stage Hurdle 模型架构</strong>：
+                <ul>
+                  <li><strong>Stage 1 (分类器)</strong>：利用 GBDT 预测借款人属于“恶性重度绝收（Loss > 50%）”的后验概率 $p_1(X)$；</li>
+                  <li><strong>Stage 2 (条件回归器)</strong>：分别在轻度损失组与重度绝收组内拟合连续损失率 $\hat{y}_{\text{low}}(X)$ 与 $\hat{y}_{\text{high}}(X)$；</li>
+                  <li><strong>全概率条件期望</strong>：$\mathbb{E}[\text{LGD} \mid X] = [1 - p_1(X)] \cdot \hat{y}_{\text{low}}(X) + p_1(X) \cdot \hat{y}_{\text{high}}(X)$；</li>
+                </ul>
+              </li>
+              <li><strong>实测表现</strong>：在 26.8W 真实违约样本上，Hurdle 模型 MAE 达 0.1480，Spearman 秩相关 0.4347，显著优于传统单阶段回归。</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q9">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q9')">
+              <span class="qa-question">Q9: 什么是 RAROC 定价模型？为什么 C/D 级次级资产会出现利差净收益 (NIM) 负值倒挂？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-killer">商业精算</span><span class="badge badge-hard">风险定价</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>保本定价精算与倒挂机理：</strong>
+            <p><strong>贷款利率精算公式：</strong>$\text{APR} = \text{FTP}(3.5\%) + \text{OPEX}(1.5\%) + \text{EL\%} + r_{\text{target}}(12\%) \times K(\text{PD}, \text{LGD})$。</p>
+            <p><strong>利差净收益率 NIM 计算：</strong>$\text{NIM} = \text{APR} - \text{FTP} - \text{OPEX} - \text{EL\%}$。</p>
+            <p><strong>C/D 级资产负值倒挂论证：</strong></p>
+            <ul>
+              <li>在我们的 10 级主标尺实测中，D 级资产的预期损失率 $\text{EL\%} = 28.64\%$，资本占用 $K = 9.56\%$；</li>
+              <li>按公式推导，其理论保本年化利率需达到：$3.5\% + 1.5\% + 28.64\% + 12\% \times 9.56\% = \mathbf{34.79\%}$；</li>
+              <li>但由于受到<strong>国家法律 24% 司法保护上限</strong>的强约束，系统最高只能定价 23.84%；</li>
+              <li>导致其实际净利差 $\text{NIM} = 23.84\% - 3.5\% - 1.5\% - 28.64\% = \mathbf{-9.80\%}$！</li>
+              <li><strong>业务结论</strong>：放款一笔倒亏 9.8%，证明高利贷无法覆盖次级客群的极端坏账，策略端必须予以<strong>一票否决坚决拒贷</strong>！</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 5: 业务与主管面（策略中台与架构） -->
+      <!-- ========================================================================= -->
+      <section id="tab-round3" class="tab-pane">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">📈 业务与主管面：授信策略、决策中台与 MLOps 监控</h2>
+
+        <div class="qa-search-box">
+          <input type="text" class="qa-search-input" placeholder="🔍 搜索策略与主管面考点（如：双切点、硬卡规则、PSI漂移、延迟优化...）" oninput="filterQA(this.value, 'tab-round3')">
+        </div>
+
+        <details class="qa-item" data-id="q10">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q10')">
+              <span class="qa-question">Q10: 五大准入一票否决硬卡规则是什么？为什么要将其前置于模型打分？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-easy">规则引擎</span><span class="badge badge-medium">系统降本</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>五大硬卡规则与前置效益：</strong>
+            <ol>
+              <li><strong>五大硬卡</strong>：负债硬卡 ($\text{DTI} > 40\%$)、征信硬卡 ($\text{FICO} < 660$)、开户硬卡 (24M新开 $>8$户)、还款比硬卡 (月供/收入 $>35\%$)、小微借款用途强制转人工复核；</li>
+              <li><strong>前置执行的工程与商业价值</strong>：
+                <ul>
+                  <li><strong>大幅节省外部征信接口成本</strong>：外部多头征信单次调用需数元，前置硬卡直接拦截 <strong>15.2%</strong> 的恶性客户，年化节省数百万元接口费；</li>
+                  <li><strong>降低高并发下的系统推理计算负载</strong>：短路求值（Short-circuit），直接阻断后续复杂 GBDT、TreeSHAP 和巴塞尔矩阵计算。</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q11">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q11')">
+              <span class="qa-question">Q11: 双切点优化模型（Double Cutoffs）的经济学直觉是什么？三大策略回测结果如何？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-hard">策略优化</span><span class="badge badge-medium">利润最大化</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>双切点均衡原理与三大策略回测：</strong>
+            <ol>
+              <li><strong>双切点 $[c_{\text{review}}, c_{\text{approve}}]$ 经济学直觉</strong>：
+                <ul>
+                  <li>上切点 $c_{\text{approve}}$：自动秒批与人工复核后再批的边际净利润相等；高于此分直接秒批，节省单笔 $20~$30 的人工信审成本；</li>
+                  <li>下切点 $c_{\text{review}}$：人工复核挽回好客户的边际利差收益恰好覆盖人工审核成本；低于此分直接拒贷；</li>
+                </ul>
+              </li>
+              <li><strong>29.3 万样本全量策略回测指标</strong>：
+                <ul>
+                  <li><strong>Conservative (保守型)</strong>：秒批 19.81%，复核 25.02%，净利润 <strong>$83.28M</strong>；</li>
+                  <li>⭐ <strong>Balanced (平衡型 Champion)</strong>：秒批 <strong>51.99%</strong>，复核 <strong>23.36%</strong>，净利润 <strong>$171.03M</strong>（利润提升 <strong>+105% / +$87.75M</strong>）；</li>
+                  <li><strong>Aggressive (激进型)</strong>：秒批 70.99%，坏账攀升，资产净利润 $238.53M；</li>
+                  <li><strong>策略选型</strong>：Balanced 在审批效率（75%自动化）、人工负荷（23%）与净利润之间取得最高 ROI 均衡，被确立为生产上线方案。</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q12">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q12')">
+              <span class="qa-question">Q12: 决策流水线是如何做到单笔 P50 延迟 14.95ms 的？做了哪些工程性能优化？</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-medium">工程高可用</span><span class="badge badge-hard">低延迟</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>低延迟架构三大约束与工程实践：</strong>
+            <ol>
+              <li><strong>预编译定长结构组装，杜绝 Pandas 内存碎片</strong>：实时推理路径中禁止频繁构造单行 `pd.DataFrame`，采用底层定长 Dict 快速组装，避免频繁的堆内存分配与垃圾回收；</li>
+              <li><strong>NumPy 连续内存单批矢量推理（Batch-1 Vectorized Inference）</strong>：直接向底层 C++ 编写的 LightGBM 传递 C 连续浮点数组指针，消除对象转换开销；</li>
+              <li><strong>短路求值设计（Short-Circuiting）</strong>：前置硬卡一旦触发，立即直接返回 Decline 决策与原因码，跳过后续所有计算；</li>
+              <li><strong>压测实测指标</strong>：500 笔并发请求下，P50 延迟 <strong>14.95 ms</strong>，P95 延迟 <strong>16.93 ms</strong>，P99 极端延迟 <strong>18.43 ms</strong>，单进程 QPS 达 <strong>66.6 Req/s</strong>。</li>
+            </ol>
+          </div>
+        </details>
+      </section>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 6: 压力面与高难陷阱题 -->
+      <!-- ========================================================================= -->
+      <section id="tab-killer" class="tab-pane">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">💥 压力面与高难度陷阱题满分防守</h2>
+
+        <div class="qa-search-box">
+          <input type="text" class="qa-search-input" placeholder="🔍 搜索高难陷阱题（如：AUC才0.71、深度学习、数据泄露...）" oninput="filterQA(this.value, 'tab-killer')">
+        </div>
+
+        <details class="qa-item" data-id="q13">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q13')">
+              <span class="qa-question">Q13: 陷阱题：“你的模型在验证集上 AUC 才 0.7163，有些网上开源或者比赛能做到 0.90+，你的模型是不是不行？”</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-killer">极度高危陷阱</span><span class="badge badge-hard">专业度碾压</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>反杀级降维打击回答：</strong>
+            <p>“面试官您好，这恰恰证明了我们项目是<strong>严格遵循真实金融风控合规标准、彻底排除一切数据泄露的工业级实践</strong>：</p>
+            <ol>
+              <li><strong>Kaggle 高分（0.90+）的本质是发生了严重的数据泄露</strong>：网上很多开源项目使用了 `sub_grade`（平台自带违约评级）、`int_rate`（基于违约率的定价结果）、`total_rec_prncp`（贷后回收本金）、`last_pymnt_d` 等贷后或内生性变量。这些字段在借款人点击申请的 $T_0$ 时刻是<strong>绝对无法获取</strong>的！</li>
+              <li><strong>严苛的数据泄露排查</strong>：在 Step 4 中，我们依据 $T_0$ 可知性铁律，逐一审计了 151 个字段，硬性剔除了 48 个贷后表现与平台定价变量，确保进入模型的全部为纯净贷前可用特征；</li>
+              <li><strong>行业真实基准</strong>：在成熟商业银行的无抵押个人信用贷（Unsecured Consumer Loan）A 卡中，基于纯贷前征信与基本面数据的真实 AUC 行业公认健康区间就在 <strong>0.70 ~ 0.75</strong> 之间。如果贷前纯净 A 卡跑出 0.85+ 以上，风控验证委员会第一反应是必定存在严重数据泄露，必须一票否决排查！”</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="qa-item" data-id="q14">
+          <summary class="qa-header">
+            <div class="qa-title-group">
+              <input type="checkbox" class="qa-checkbox" onclick="event.stopPropagation(); toggleMastered('q14')">
+              <span class="qa-question">Q14: 陷阱题：“现在大模型和深度学习这么火，为什么信贷风控核心模型依然坚守评分卡和 GBDT，而不用深度神经网络？”</span>
+            </div>
+            <div class="qa-badges"><span class="badge badge-hard">模型选型</span><span class="badge badge-medium">行业洞察</span></div>
+          </summary>
+          <div class="qa-body">
+            <strong>全面深刻的行业答辩：</strong>
+            <ol>
+              <li><strong>监管审计与合规知情权红线</strong>：中美金融监管（美国 ECOA Regulation B、中国银保监会要求）明确规定信贷决策必须具备完全可解释性，拒贷必须出具 Top 4 Adverse Action 原因码。逻辑回归与 TreeSHAP 可以精确计算边际失分，而深度学习在表格数据上属于高阶黑盒，无法通过外部监管合规审计；</li>
+              <li><strong>表格数据（Tabular Data）归纳偏置差异</strong>：深度学习在图像、自然语言等具有局部连续流形结构的数据上表现卓越，但在表格数据上，树模型的轴对齐超平面分割天然契合表格特征的离散决策逻辑，多项权威学术 Benchmark 表明 GBDT 在结构化表格数据上全面压制深度神经网络；</li>
+              <li><strong>推理延迟与上线成本</strong>：评分卡线上转化为微秒级静态查表（&lt;0.1ms），GBDT 仅耗时几毫秒，无需昂贵的 GPU 算力集群支撑，兼具极高的经济效益与系统稳定性。</li>
+            </ol>
+          </div>
+        </details>
+      </section>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 7: 核心量化指标对账表 -->
+      <!-- ========================================================================= -->
+      <section id="tab-metrics" class="tab-pane">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">📊 核心量化指标黄金对账表</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 1rem;">面试现场被问到任何数值，必须能够<strong>一秒脱口而出</strong>：</p>
+        
+        <table class="styled-table">
+          <thead>
+            <tr><th>维度指标</th><th>精确量化数值</th><th>技术价值与业务含义</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>全量样本规模</strong></td><td><strong>1,344,418 笔 (134.4万)</strong></td><td>82.6W 训练 / 29.3W 验证 / 22.5W OOT 跨期，工业级大数据</td></tr>
+            <tr><td><strong>资产发放总额</strong></td><td><strong>$4,240.36 Million (42.4 亿美元)</strong></td><td>支撑 10 级评级主标尺资产负债大盘计量</td></tr>
+            <tr><td><strong>评分卡性能</strong></td><td><strong>Valid AUC 0.6961, KS 28.15%</strong></td><td>Base Points 758分，OOT AUC 0.6814 (衰减仅 2.1%)</td></tr>
+            <tr><td><strong>LightGBM 调优性能</strong></td><td><strong>Valid AUC 0.7163, OOT AUC 0.7041</strong></td><td>Optuna TPE 贝叶斯优化，跨越 0.70+ 工业大关</td></tr>
+            <tr><td><strong>IFRS 9 预期损失拨备</strong></td><td><strong>$450.50 Million (组合平均 EL 10.62%)</strong></td><td>AAA 级 1.31% 陡峭上升至 D 级 29.36% (高危占 67%)</td></tr>
+            <tr><td><strong>巴塞尔 99.9% 资本要求</strong></td><td><strong>RWA $3,908.97M, 核心资本 $312.72M</strong></td><td>Vasicek ASRF 监管资本公式严格精算</td></tr>
+            <tr><td><strong>Champion 策略净利润</strong></td><td><strong>$171.03 Million (增利 +$87.75M)</strong></td><td>自动通过率 51.99%，复核率 23.36%，坏账率 25.19%</td></tr>
+            <tr><td><strong>单笔决策响应延迟</strong></td><td><strong>P50 14.95 ms, P99 18.43 ms</strong></td><td>单进程吞吐量 66.6 QPS，远优于 50ms SLA</td></tr>
+            <tr><td><strong>模型跨期稳定性 PSI</strong></td><td><strong>Score PSI 0.0176, PD PSI 0.0177</strong></td><td>远低于 0.10 安全线，21/24 个特征处于绿色健康区</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ========================================================================= -->
+      <!-- TAB 8: 简历话术与自我介绍 -->
+      <!-- ========================================================================= -->
+      <section id="tab-pitch" class="tab-pane">
+        <h2 style="margin-bottom: 1rem; font-size: 1.6rem; color: var(--text-primary);">🎤 面试 1 分钟与 3 分钟自我介绍台词库</h2>
+
+        <div class="formula-card" style="margin-bottom: 1.5rem;">
+          <h3 style="color: var(--accent-primary); margin-bottom: 0.75rem;">⏱️ 1 分钟精炼版（一面开场 / HR / 快速电面）</h3>
+          <p style="font-size: 0.95rem; line-height: 1.8; color: var(--text-primary);">
+            “面试官您好！我主导开发了一套<strong>工业级信贷全生命周期风控决策中枢与计量引擎</strong>。该项目基于 <strong>134.4 万真实借贷数据</strong>，构建了从数据工程到顶层商业变现的完整闭环：
+            <br>1. <strong>模型层</strong>：构建了 MIP 最优分箱的逻辑回归评分卡，并基于 Optuna 贝叶斯调优构建 LightGBM 挑战者模型（AUC 0.7163），利用 TreeSHAP 实现了博弈论级白盒因果归因；
+            <br>2. <strong>量化精算层</strong>：构建了巴塞尔协议 PD/LGD/EAD 三要素模型，在 42.4 亿美元真实资产上全流程计量了 IFRS 9 拨备（$450.5M）与巴塞尔 99.9% 经济资本；
+            <br>3. <strong>策略与工程层</strong>：建立了基于 RAROC 的千人千面风险定价与边际利润双切点策略（Champion 策略创利 1.71 亿美元），封装了 P50 延迟 14.95ms 的决策流水线与 Streamlit 交互式管理驾驶舱。非常期待与您深入探讨！”
+          </p>
+        </div>
+
+        <div class="formula-card">
+          <h3 style="color: var(--accent-purple); margin-bottom: 0.75rem;">⏱️ 3 分钟技术深度版（二面技术深度面 / 主管面）</h3>
+          <p style="font-size: 0.95rem; line-height: 1.8; color: var(--text-primary);">
+            “面试官您好！我重点介绍一下我的核心项目 —— <strong>信贷风控决策中枢与全生命周期智能风控系统</strong>。很多风控项目往往局限于跑一个二分类分类器，而我希望探索银行从底层数据到顶层资本计量、额度定价与决策中枢的完整端到端架构：
+            <br><br><strong>第一部分：高严谨性特征工程与模型竞技</strong>
+            <br>• 采用 134.4 万真实样本，按时间截断划分为 82.6W 训练集、29.3W 验证集与 22.5W OOT 跨期测试集，彻底杜绝数据泄露；
+            <br>• 衍生了杠杆利用率等 15 个业务特征，利用 MIP 最优分箱经 IV>0.02、Corr<0.7、VIF<10 与单调性 4 轮严选构建 24 维白盒评分卡；
+            <br>• 训练 LightGBM/XGBoost 竞技，经 Optuna 调优后 Valid AUC 达 0.7163，并用 TreeSHAP 实现了全局与局部决策瀑布归因。
+            <br><br><strong>第二部分：巴塞尔协议与 IFRS 9 预期损失量化计量（核心亮点）</strong>
+            <br>• 用保序回归完成 PD 校准，映射标准 10 级主标尺（AAA~D）；
+            <br>• 从 26.8 万真实违约贷款中提取净清收率，构建 Two-Stage Hurdle LGD 双模型（MAE 0.1480）；
+            <br>• 构建等额本息本金衰减函数训练 EAD 敞口模型；
+            <br>• 在 42.4 亿美元资产上计量出 IFRS 9 拨备 $450.5M 与巴塞尔 RWA $3,908.97M。
+            <br><br><strong>第三部分：授信策略、RAROC 风险定价与 MLOps 工程中台</strong>
+            <br>• 策略端建立了‘前置硬卡 + 边际利润双切点软规则’，平衡型 Champion 策略实现 $171.03M 最高净利；
+            <br>• 额度定价端推导了基于 RAROC ≥ 12% 目标回报率的千人千面 APR 定价，结合 DSR 40% 负债硬约束梯级授信；
+            <br>• 将七大子系统封装为 DAG 决策流水线，实测单笔 P50 延迟仅 14.95ms，并搭建了模型分 PSI 达 0.0176 的监控大屏与 Streamlit 风控驾驶舱。”
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Right Sidebar: Quick Reference Sheet -->
+    <aside class="right-sidebar">
+      <h4>⚡ 核心量化指标速记卡</h4>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">全量样本数</span>
+        <span class="quick-metric-val">1,344,418 笔</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">资产总规模</span>
+        <span class="quick-metric-val">$4,240.36 M</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">基准评分卡 AUC</span>
+        <span class="quick-metric-val">0.6961</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">LightGBM OOT AUC</span>
+        <span class="quick-metric-val">0.7041</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">IFRS 9 拨备</span>
+        <span class="quick-metric-val">$450.50 M</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">巴塞尔 RWA</span>
+        <span class="quick-metric-val">$3,908.97 M</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">核心资本占用</span>
+        <span class="quick-metric-val">$312.72 M</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">Champion 净利润</span>
+        <span class="quick-metric-val">$171.03 M</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">决策 P50 延迟</span>
+        <span class="quick-metric-val">14.95 ms</span>
+      </div>
+      <div class="quick-metric-row">
+        <span class="quick-metric-label">评分卡 PSI</span>
+        <span class="quick-metric-val">0.0176 (极稳)</span>
+      </div>
+
+      <h4 style="margin-top: 1.5rem;">🎯 答辩三大核心原则</h4>
+      <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
+        <p>1. <strong>张口必有量化支撑</strong>：杜绝“大概”、“不错”，用精准数字展现工程底气；</p>
+        <p style="margin-top: 0.5rem;">2. <strong>业务与算法深度挂钩</strong>：牢记 AUC 不是终点，净利润与资本占用才是核心目标；</p>
+        <p style="margin-top: 0.5rem;">3. <strong>坚守合规与安全底线</strong>：严禁使用 SMOTE 与未可知变量，主打白盒与稳健。</p>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    // Tab Switching Logic
+    function switchTab(tabId, el) {
+      document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.toc-link').forEach(l => l.classList.remove('active'));
+
+      const targetPane = document.getElementById(tabId);
+      if (targetPane) targetPane.classList.add('active');
+
+      if (el) el.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Theme Toggle Logic
+    function toggleTheme() {
+      const html = document.documentElement;
+      const current = html.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('finrisk_theme', next);
+      document.getElementById('themeIcon').textContent = next === 'dark' ? '🌓' : '☀️';
+    }
+
+    // Load Saved Theme
+    const savedTheme = localStorage.getItem('finrisk_theme');
+    if (savedTheme) {
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.getElementById('themeIcon').textContent = savedTheme === 'dark' ? '🌓' : '☀️';
+    }
+
+    // Progress Tracker Logic
+    const STORAGE_KEY = 'finrisk_interview_mastered';
+    function toggleMastered(id) {
+      let mastered = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      if (mastered.includes(id)) {
+        mastered = mastered.filter(item => item !== id);
+      } else {
+        mastered.push(id);
+      }
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(mastered));
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const allCheckboxes = document.querySelectorAll('.qa-checkbox');
+      const total = allCheckboxes.length;
+      const mastered = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+
+      allCheckboxes.forEach(cb => {
+        const id = cb.closest('.qa-item')?.getAttribute('data-id');
+        if (id && mastered.includes(id)) {
+          cb.checked = true;
+        }
+      });
+
+      const count = mastered.length;
+      const pct = total > 0 ? Math.round((count / total) * 100) : 0;
+      document.getElementById('progressBar').style.width = pct + '%';
+      document.getElementById('progressPercentage').textContent = pct + '%';
+      document.getElementById('progressDetail').textContent = `已掌握 ${count} / ${total} 个核心高频考点`;
+    }
+
+    // QA Search Filter
+    function filterQA(query, containerId) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      const items = container.querySelectorAll('.qa-item');
+      query = query.toLowerCase().trim();
+
+      items.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        if (text.includes(query)) {
+          item.style.display = 'block';
+          if (query.length > 1) item.open = true;
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', updateProgress);
+  </script>
+</body>
+</html>

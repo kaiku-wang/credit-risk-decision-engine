@@ -1,0 +1,48 @@
+{
+  "policy_version": "2.0.0",
+  "champion_strategy": "balanced",
+  "strategies": {
+    "conservative": {
+      "description": "保守型策略：严控坏账，适用于宏观经济下行或资金紧张期",
+      "approve_score": 670,
+      "review_score": 650,
+      "hard_knockout_rules": {
+        "max_dti": 35.0,
+        "min_fico": 670,
+        "max_acc_open_24m": 8,
+        "max_installment_to_income": 0.35
+      }
+    },
+    "balanced": {
+      "description": "平衡型策略 (Champion)：利润最大化，通过率与坏账率最优平衡",
+      "approve_score": 655,
+      "review_score": 635,
+      "hard_knockout_rules": {
+        "max_dti": 40.0,
+        "min_fico": 660,
+        "max_acc_open_24m": 8,
+        "max_installment_to_income": 0.35
+      }
+    },
+    "aggressive": {
+      "description": "激进型策略：快速做大资产规模，适用于开城扩张与存量促活",
+      "approve_score": 640,
+      "review_score": 620,
+      "hard_knockout_rules": {
+        "max_dti": 45.0,
+        "min_fico": 650,
+        "max_acc_open_24m": 10,
+        "max_installment_to_income": 0.4
+      }
+    }
+  },
+  "manual_review_rules": [
+    {
+      "field": "purpose",
+      "operator": "==",
+      "value": "small_business",
+      "action": "MANUAL_REVIEW",
+      "reason": "商业借款流水复核"
+    }
+  ]
+}

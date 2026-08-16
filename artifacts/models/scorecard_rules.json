@@ -1,0 +1,1972 @@
+{
+  "base_points": 758,
+  "scaling_params": {
+    "base_score": 600,
+    "base_odds": 50,
+    "pdo": 20,
+    "A": 712.8771237954945,
+    "B": 28.85390081777927,
+    "base_points": 757.7153043187985
+  },
+  "rules": {
+    "term": {
+      "dtype": "categorical",
+      "iv": 0.2394,
+      "coefficient": -0.9266,
+      "bins": [
+        {
+          "bin_label": "['36 months']",
+          "woe": 0.3354,
+          "points": 9,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "36 months"
+          ]
+        },
+        {
+          "bin_label": "['60 months']",
+          "woe": -0.7282,
+          "points": -19,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "60 months"
+          ]
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "fico_range_low": {
+      "dtype": "numerical",
+      "iv": 0.1329,
+      "coefficient": -0.5696,
+      "bins": [
+        {
+          "bin_label": "(-inf, 677.50)",
+          "woe": -0.2905,
+          "points": -5,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 677.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[677.50, 687.50)",
+          "woe": -0.1439,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 677.5,
+          "upper_bound": 687.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[687.50, 697.50)",
+          "woe": -0.0507,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 687.5,
+          "upper_bound": 697.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[697.50, 712.50)",
+          "woe": 0.1529,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 697.5,
+          "upper_bound": 712.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[712.50, 732.50)",
+          "woe": 0.3988,
+          "points": 7,
+          "is_missing": false,
+          "lower_bound": 712.5,
+          "upper_bound": 732.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[732.50, 757.50)",
+          "woe": 0.7221,
+          "points": 12,
+          "is_missing": false,
+          "lower_bound": 732.5,
+          "upper_bound": 757.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[757.50, inf)",
+          "woe": 1.2547,
+          "points": 21,
+          "is_missing": false,
+          "lower_bound": 757.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "loan_to_income": {
+      "dtype": "numerical",
+      "iv": 0.1253,
+      "coefficient": -0.5614,
+      "bins": [
+        {
+          "bin_label": "(-inf, 0.06)",
+          "woe": 0.6358,
+          "points": 10,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 0.06,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.06, 0.14)",
+          "woe": 0.4036,
+          "points": 7,
+          "is_missing": false,
+          "lower_bound": 0.06,
+          "upper_bound": 0.14,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.14, 0.20)",
+          "woe": 0.2074,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 0.14,
+          "upper_bound": 0.2,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.20, 0.24)",
+          "woe": 0.0233,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 0.2,
+          "upper_bound": 0.24,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.24, 0.29)",
+          "woe": -0.1319,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 0.24,
+          "upper_bound": 0.29,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.29, 0.33)",
+          "woe": -0.2944,
+          "points": -5,
+          "is_missing": false,
+          "lower_bound": 0.29,
+          "upper_bound": 0.33,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.33, inf)",
+          "woe": -0.5307,
+          "points": -9,
+          "is_missing": false,
+          "lower_bound": 0.33,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "dti": {
+      "dtype": "numerical",
+      "iv": 0.0791,
+      "coefficient": -0.4088,
+      "bins": [
+        {
+          "bin_label": "(-inf, 8.99)",
+          "woe": 0.4232,
+          "points": 5,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 8.99,
+          "categories": []
+        },
+        {
+          "bin_label": "[8.99, 13.48)",
+          "woe": 0.2529,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 8.99,
+          "upper_bound": 13.48,
+          "categories": []
+        },
+        {
+          "bin_label": "[13.48, 15.07)",
+          "woe": 0.1651,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 13.48,
+          "upper_bound": 15.07,
+          "categories": []
+        },
+        {
+          "bin_label": "[15.07, 21.02)",
+          "woe": 0.0398,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 15.07,
+          "upper_bound": 21.02,
+          "categories": []
+        },
+        {
+          "bin_label": "[21.02, 25.65)",
+          "woe": -0.1754,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 21.02,
+          "upper_bound": 25.65,
+          "categories": []
+        },
+        {
+          "bin_label": "[25.65, 28.98)",
+          "woe": -0.2742,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": 25.65,
+          "upper_bound": 28.98,
+          "categories": []
+        },
+        {
+          "bin_label": "[28.98, inf)",
+          "woe": -0.5034,
+          "points": -6,
+          "is_missing": false,
+          "lower_bound": 28.98,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "acc_open_past_24mths": {
+      "dtype": "numerical",
+      "iv": 0.0757,
+      "coefficient": -0.6758,
+      "bins": [
+        {
+          "bin_label": "(-inf, 1.50)",
+          "woe": 0.4314,
+          "points": 8,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 1.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[1.50, 2.50)",
+          "woe": 0.2517,
+          "points": 5,
+          "is_missing": false,
+          "lower_bound": 1.5,
+          "upper_bound": 2.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[2.50, 3.50)",
+          "woe": 0.1639,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 2.5,
+          "upper_bound": 3.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[3.50, 4.50)",
+          "woe": -0.0049,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 3.5,
+          "upper_bound": 4.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[4.50, 6.50)",
+          "woe": -0.1456,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": 4.5,
+          "upper_bound": 6.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[6.50, 8.50)",
+          "woe": -0.2832,
+          "points": -6,
+          "is_missing": false,
+          "lower_bound": 6.5,
+          "upper_bound": 8.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[8.50, inf)",
+          "woe": -0.4985,
+          "points": -10,
+          "is_missing": false,
+          "lower_bound": 8.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.2557,
+          "points": 5,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "bc_open_to_buy": {
+      "dtype": "numerical",
+      "iv": 0.0624,
+      "coefficient": -0.4807,
+      "bins": [
+        {
+          "bin_label": "(-inf, 124.50)",
+          "woe": -0.386,
+          "points": -5,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 124.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[124.50, 2777.50)",
+          "woe": -0.1795,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 124.5,
+          "upper_bound": 2777.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[2777.50, 6524.50)",
+          "woe": -0.0642,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 2777.5,
+          "upper_bound": 6524.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[6524.50, 9755.50)",
+          "woe": 0.0694,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 6524.5,
+          "upper_bound": 9755.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[9755.50, 19995.00)",
+          "woe": 0.2266,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 9755.5,
+          "upper_bound": 19995.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[19995.00, 29386.00)",
+          "woe": 0.3526,
+          "points": 5,
+          "is_missing": false,
+          "lower_bound": 19995.0,
+          "upper_bound": 29386.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[29386.00, inf)",
+          "woe": 0.7228,
+          "points": 10,
+          "is_missing": false,
+          "lower_bound": 29386.0,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.1881,
+          "points": 3,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "verification_status": {
+      "dtype": "categorical",
+      "iv": 0.0535,
+      "coefficient": -0.2547,
+      "bins": [
+        {
+          "bin_label": "['Not Verified']",
+          "woe": 0.3804,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "Not Verified"
+          ]
+        },
+        {
+          "bin_label": "['Source Verified']",
+          "woe": -0.0938,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "Source Verified"
+          ]
+        },
+        {
+          "bin_label": "['Verified']",
+          "woe": -0.1846,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "Verified"
+          ]
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "avg_cur_bal": {
+      "dtype": "numerical",
+      "iv": 0.0486,
+      "coefficient": -0.2179,
+      "bins": [
+        {
+          "bin_label": "(-inf, 1185.50)",
+          "woe": 0.0031,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 1185.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[1185.50, 4173.50)",
+          "woe": -0.2127,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 1185.5,
+          "upper_bound": 4173.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[4173.50, 9469.50)",
+          "woe": -0.1444,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 4173.5,
+          "upper_bound": 9469.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[9469.50, 14506.50)",
+          "woe": -0.0091,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 9469.5,
+          "upper_bound": 14506.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[14506.50, 26902.50)",
+          "woe": 0.1616,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 14506.5,
+          "upper_bound": 26902.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[26902.50, 40779.50)",
+          "woe": 0.4134,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 26902.5,
+          "upper_bound": 40779.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[40779.50, inf)",
+          "woe": 0.5604,
+          "points": 4,
+          "is_missing": false,
+          "lower_bound": 40779.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.1882,
+          "points": 1,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "mo_sin_rcnt_tl": {
+      "dtype": "numerical",
+      "iv": 0.0407,
+      "coefficient": -0.3325,
+      "bins": [
+        {
+          "bin_label": "(-inf, 1.50)",
+          "woe": -0.2991,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 1.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[1.50, 3.50)",
+          "woe": -0.2038,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 1.5,
+          "upper_bound": 3.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[3.50, 5.50)",
+          "woe": -0.0354,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 3.5,
+          "upper_bound": 5.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[5.50, 8.50)",
+          "woe": 0.0195,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 5.5,
+          "upper_bound": 8.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[8.50, 13.50)",
+          "woe": 0.1054,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 8.5,
+          "upper_bound": 13.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[13.50, 17.50)",
+          "woe": 0.2797,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 13.5,
+          "upper_bound": 17.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[17.50, inf)",
+          "woe": 0.443,
+          "points": 4,
+          "is_missing": false,
+          "lower_bound": 17.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.188,
+          "points": 2,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "mort_to_total_acc_ratio": {
+      "dtype": "numerical",
+      "iv": 0.0376,
+      "coefficient": -0.2024,
+      "bins": [
+        {
+          "bin_label": "(-inf, 0.02)",
+          "woe": -0.1998,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 0.02,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.02, 0.05)",
+          "woe": -0.0694,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 0.02,
+          "upper_bound": 0.05,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.05, 0.08)",
+          "woe": 0.0444,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 0.05,
+          "upper_bound": 0.08,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.08, 0.15)",
+          "woe": 0.1621,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 0.08,
+          "upper_bound": 0.15,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.15, 0.20)",
+          "woe": 0.2768,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 0.15,
+          "upper_bound": 0.2,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.20, inf)",
+          "woe": 0.3711,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 0.2,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.2557,
+          "points": 1,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "annual_inc": {
+      "dtype": "numerical",
+      "iv": 0.0358,
+      "coefficient": -0.2512,
+      "bins": [
+        {
+          "bin_label": "(-inf, 43344.00)",
+          "woe": -0.2092,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 43344.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[43344.00, 49004.00)",
+          "woe": -0.1476,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 43344.0,
+          "upper_bound": 49004.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[49004.00, 65132.80)",
+          "woe": -0.0782,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 49004.0,
+          "upper_bound": 65132.8,
+          "categories": []
+        },
+        {
+          "bin_label": "[65132.80, 81608.66)",
+          "woe": 0.0432,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 65132.8,
+          "upper_bound": 81608.66,
+          "categories": []
+        },
+        {
+          "bin_label": "[81608.66, 96209.00)",
+          "woe": 0.1263,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 81608.66,
+          "upper_bound": 96209.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[96209.00, 120733.00)",
+          "woe": 0.2569,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 96209.0,
+          "upper_bound": 120733.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[120733.00, inf)",
+          "woe": 0.3968,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 120733.0,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "loan_amnt": {
+      "dtype": "numerical",
+      "iv": 0.0346,
+      "coefficient": 0.1449,
+      "bins": [
+        {
+          "bin_label": "(-inf, 5987.50)",
+          "woe": 0.2638,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 5987.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[5987.50, 7012.50)",
+          "woe": 0.3507,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 5987.5,
+          "upper_bound": 7012.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[7012.50, 9012.50)",
+          "woe": 0.2196,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 7012.5,
+          "upper_bound": 9012.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[9012.50, 10012.50)",
+          "woe": 0.0855,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 9012.5,
+          "upper_bound": 10012.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[10012.50, 15062.50)",
+          "woe": -0.0645,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 10012.5,
+          "upper_bound": 15062.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[15062.50, 28012.50)",
+          "woe": -0.1564,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 15062.5,
+          "upper_bound": 28012.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[28012.50, inf)",
+          "woe": -0.2302,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 28012.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "percent_bc_gt_75": {
+      "dtype": "numerical",
+      "iv": 0.0333,
+      "coefficient": -0.1445,
+      "bins": [
+        {
+          "bin_label": "(-inf, 10.80)",
+          "woe": 0.316,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 10.8,
+          "categories": []
+        },
+        {
+          "bin_label": "[10.80, 30.40)",
+          "woe": 0.0882,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 10.8,
+          "upper_bound": 30.4,
+          "categories": []
+        },
+        {
+          "bin_label": "[30.40, 35.50)",
+          "woe": 0.0342,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 30.4,
+          "upper_bound": 35.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[35.50, 52.55)",
+          "woe": -0.0384,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 35.5,
+          "upper_bound": 52.55,
+          "categories": []
+        },
+        {
+          "bin_label": "[52.55, 68.95)",
+          "woe": -0.1034,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 52.55,
+          "upper_bound": 68.95,
+          "categories": []
+        },
+        {
+          "bin_label": "[68.95, inf)",
+          "woe": -0.1957,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 68.95,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.1872,
+          "points": 1,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "total_rev_hi_lim": {
+      "dtype": "numerical",
+      "iv": 0.0332,
+      "coefficient": -0.2539,
+      "bins": [
+        {
+          "bin_label": "(-inf, 6720.00)",
+          "woe": -0.2184,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 6720.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[6720.00, 20625.00)",
+          "woe": -0.1238,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 6720.0,
+          "upper_bound": 20625.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[20625.00, 25500.50)",
+          "woe": -0.0802,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 20625.0,
+          "upper_bound": 25500.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[25500.50, 36578.00)",
+          "woe": -0.0224,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 25500.5,
+          "upper_bound": 36578.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[36578.00, 53385.00)",
+          "woe": 0.0816,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 36578.0,
+          "upper_bound": 53385.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[53385.00, 70262.00)",
+          "woe": 0.2879,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 53385.0,
+          "upper_bound": 70262.0,
+          "categories": []
+        },
+        {
+          "bin_label": "[70262.00, inf)",
+          "woe": 0.5314,
+          "points": 4,
+          "is_missing": false,
+          "lower_bound": 70262.0,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.188,
+          "points": 1,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "mo_sin_rcnt_rev_tl_op": {
+      "dtype": "numerical",
+      "iv": 0.0305,
+      "coefficient": 0.3175,
+      "bins": [
+        {
+          "bin_label": "(-inf, 1.50)",
+          "woe": -0.2871,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 1.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[1.50, 3.50)",
+          "woe": -0.1816,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 1.5,
+          "upper_bound": 3.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[3.50, 9.50)",
+          "woe": -0.0432,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 3.5,
+          "upper_bound": 9.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[9.50, 17.50)",
+          "woe": -0.0042,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 9.5,
+          "upper_bound": 17.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[17.50, 24.50)",
+          "woe": 0.1484,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 17.5,
+          "upper_bound": 24.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[24.50, 39.50)",
+          "woe": 0.3003,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": 24.5,
+          "upper_bound": 39.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[39.50, inf)",
+          "woe": 0.4002,
+          "points": -4,
+          "is_missing": false,
+          "lower_bound": 39.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.188,
+          "points": -2,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "mths_since_recent_inq": {
+      "dtype": "numerical",
+      "iv": 0.0305,
+      "coefficient": -0.4577,
+      "bins": [
+        {
+          "bin_label": "(-inf, 1.50)",
+          "woe": -0.23,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 1.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[1.50, 3.50)",
+          "woe": -0.1451,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 1.5,
+          "upper_bound": 3.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[3.50, 4.50)",
+          "woe": -0.0601,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 3.5,
+          "upper_bound": 4.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[4.50, 6.50)",
+          "woe": -0.0162,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 4.5,
+          "upper_bound": 6.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[6.50, 9.50)",
+          "woe": 0.0058,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 6.5,
+          "upper_bound": 9.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[9.50, 14.50)",
+          "woe": 0.0729,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 9.5,
+          "upper_bound": 14.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[14.50, inf)",
+          "woe": 0.1898,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": 14.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.3042,
+          "points": 4,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "mths_since_recent_bc": {
+      "dtype": "numerical",
+      "iv": 0.0302,
+      "coefficient": -0.4767,
+      "bins": [
+        {
+          "bin_label": "(-inf, 3.50)",
+          "woe": -0.2756,
+          "points": -4,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 3.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[3.50, 5.50)",
+          "woe": -0.0991,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 3.5,
+          "upper_bound": 5.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[5.50, 17.50)",
+          "woe": -0.0771,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 5.5,
+          "upper_bound": 17.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[17.50, 23.50)",
+          "woe": 0.0152,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 17.5,
+          "upper_bound": 23.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[23.50, 28.50)",
+          "woe": 0.125,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 23.5,
+          "upper_bound": 28.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[28.50, 56.50)",
+          "woe": 0.1619,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 28.5,
+          "upper_bound": 56.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[56.50, inf)",
+          "woe": 0.3284,
+          "points": 5,
+          "is_missing": false,
+          "lower_bound": 56.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.1934,
+          "points": 3,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "revol_util": {
+      "dtype": "numerical",
+      "iv": 0.0271,
+      "coefficient": 0.1112,
+      "bins": [
+        {
+          "bin_label": "(-inf, 19.15)",
+          "woe": 0.3918,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 19.15,
+          "categories": []
+        },
+        {
+          "bin_label": "[19.15, 36.45)",
+          "woe": 0.1849,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 19.15,
+          "upper_bound": 36.45,
+          "categories": []
+        },
+        {
+          "bin_label": "[36.45, 49.45)",
+          "woe": 0.0614,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 36.45,
+          "upper_bound": 49.45,
+          "categories": []
+        },
+        {
+          "bin_label": "[49.45, 61.85)",
+          "woe": -0.0171,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 49.45,
+          "upper_bound": 61.85,
+          "categories": []
+        },
+        {
+          "bin_label": "[61.85, 65.45)",
+          "woe": -0.0699,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 61.85,
+          "upper_bound": 65.45,
+          "categories": []
+        },
+        {
+          "bin_label": "[65.45, 90.55)",
+          "woe": -0.1339,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 65.45,
+          "upper_bound": 90.55,
+          "categories": []
+        },
+        {
+          "bin_label": "[90.55, inf)",
+          "woe": -0.2571,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 90.55,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": -0.5643,
+          "points": 2,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "num_actv_rev_tl": {
+      "dtype": "numerical",
+      "iv": 0.027,
+      "coefficient": -0.2394,
+      "bins": [
+        {
+          "bin_label": "(-inf, 3.50)",
+          "woe": 0.1986,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 3.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[3.50, 4.50)",
+          "woe": 0.0467,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 3.5,
+          "upper_bound": 4.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[4.50, 5.50)",
+          "woe": 0.0065,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 4.5,
+          "upper_bound": 5.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[5.50, 7.50)",
+          "woe": -0.043,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 5.5,
+          "upper_bound": 7.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[7.50, 9.50)",
+          "woe": -0.1757,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 7.5,
+          "upper_bound": 9.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[9.50, 11.50)",
+          "woe": -0.2415,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 9.5,
+          "upper_bound": 11.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[11.50, inf)",
+          "woe": -0.3811,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": 11.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.188,
+          "points": 1,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "mo_sin_old_rev_tl_op": {
+      "dtype": "numerical",
+      "iv": 0.0265,
+      "coefficient": -0.3249,
+      "bins": [
+        {
+          "bin_label": "(-inf, 64.50)",
+          "woe": -0.3543,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 64.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[64.50, 122.50)",
+          "woe": -0.1829,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 64.5,
+          "upper_bound": 122.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[122.50, 143.50)",
+          "woe": -0.0995,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 122.5,
+          "upper_bound": 143.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[143.50, 181.50)",
+          "woe": 0.017,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 143.5,
+          "upper_bound": 181.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[181.50, 195.50)",
+          "woe": 0.094,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 181.5,
+          "upper_bound": 195.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[195.50, 290.50)",
+          "woe": 0.101,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 195.5,
+          "upper_bound": 290.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[290.50, inf)",
+          "woe": 0.23,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 290.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.188,
+          "points": 2,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "home_ownership": {
+      "dtype": "categorical",
+      "iv": 0.0234,
+      "coefficient": -0.7284,
+      "bins": [
+        {
+          "bin_label": "['NONE', 'MORTGAGE']",
+          "woe": 0.1543,
+          "points": 3,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "NONE",
+            "MORTGAGE"
+          ]
+        },
+        {
+          "bin_label": "['OWN', 'OTHER']",
+          "woe": -0.0084,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "OWN",
+            "OTHER"
+          ]
+        },
+        {
+          "bin_label": "['RENT']",
+          "woe": -0.169,
+          "points": -4,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "RENT"
+          ]
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "inq_last_6mths": {
+      "dtype": "numerical",
+      "iv": 0.0218,
+      "coefficient": -0.4843,
+      "bins": [
+        {
+          "bin_label": "(-inf, 0.50)",
+          "woe": 0.1241,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 0.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.50, 1.50)",
+          "woe": -0.0701,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 0.5,
+          "upper_bound": 1.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[1.50, 2.50)",
+          "woe": -0.2067,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": 1.5,
+          "upper_bound": 2.5,
+          "categories": []
+        },
+        {
+          "bin_label": "[2.50, inf)",
+          "woe": -0.3268,
+          "points": -5,
+          "is_missing": false,
+          "lower_bound": 2.5,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "purpose": {
+      "dtype": "categorical",
+      "iv": 0.0205,
+      "coefficient": -0.6116,
+      "bins": [
+        {
+          "bin_label": "['car', 'educational', 'wedding', 'major_purchase', 'credit_card']",
+          "woe": 0.2299,
+          "points": 4,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "car",
+            "educational",
+            "wedding",
+            "major_purchase",
+            "credit_card"
+          ]
+        },
+        {
+          "bin_label": "['home_improvement', 'vacation']",
+          "woe": 0.1184,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "home_improvement",
+            "vacation"
+          ]
+        },
+        {
+          "bin_label": "['medical', 'debt_consolidation']",
+          "woe": -0.0795,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "medical",
+            "debt_consolidation"
+          ]
+        },
+        {
+          "bin_label": "['other', 'house', 'moving', 'small_business', 'renewable_energy']",
+          "woe": -0.1904,
+          "points": -3,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": [
+            "other",
+            "house",
+            "moving",
+            "small_business",
+            "renewable_energy"
+          ]
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    },
+    "active_bc_to_total_bc_ratio": {
+      "dtype": "numerical",
+      "iv": 0.0201,
+      "coefficient": -0.3281,
+      "bins": [
+        {
+          "bin_label": "(-inf, 0.22)",
+          "woe": 0.1494,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": null,
+          "upper_bound": 0.22,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.22, 0.30)",
+          "woe": 0.1979,
+          "points": 2,
+          "is_missing": false,
+          "lower_bound": 0.22,
+          "upper_bound": 0.3,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.30, 0.44)",
+          "woe": 0.0664,
+          "points": 1,
+          "is_missing": false,
+          "lower_bound": 0.3,
+          "upper_bound": 0.44,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.44, 0.56)",
+          "woe": -0.0382,
+          "points": 0,
+          "is_missing": false,
+          "lower_bound": 0.44,
+          "upper_bound": 0.56,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.56, 0.61)",
+          "woe": -0.054,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 0.56,
+          "upper_bound": 0.61,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.61, 0.76)",
+          "woe": -0.1332,
+          "points": -1,
+          "is_missing": false,
+          "lower_bound": 0.61,
+          "upper_bound": 0.76,
+          "categories": []
+        },
+        {
+          "bin_label": "[0.76, inf)",
+          "woe": -0.2202,
+          "points": -2,
+          "is_missing": false,
+          "lower_bound": 0.76,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Special",
+          "woe": 0.0,
+          "points": 0,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        },
+        {
+          "bin_label": "Missing",
+          "woe": 0.188,
+          "points": 2,
+          "is_missing": true,
+          "lower_bound": null,
+          "upper_bound": null,
+          "categories": []
+        }
+      ]
+    }
+  }
+}

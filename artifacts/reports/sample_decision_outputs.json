@@ -1,0 +1,137 @@
+[
+  {
+    "case_id": "CASE_01_PRIME",
+    "case_name": "超优借款人 (高信用、低负债、高收入)",
+    "decision_result": {
+      "decision": "AUTO_APPROVE",
+      "decision_timestamp": "2026-08-16 21:09:24",
+      "latency_ms": 55.33,
+      "scorecard": {
+        "score": 799,
+        "base_points": 758,
+        "feature_points": 41
+      },
+      "risk_assessment": {
+        "basel_rating": "A",
+        "calibrated_pd": 14.06,
+        "predicted_lgd": 55.33,
+        "predicted_ead_rate": 69.54,
+        "expected_loss_dollar": 1623.32,
+        "expected_loss_rate": 5.41
+      },
+      "commercial_terms": {
+        "requested_amount": 30000.0,
+        "approved_limit": 30000.0,
+        "approved_apr_pct": 11.43
+      },
+      "compliance_audit": {
+        "hit_policy_rules": [
+          "SCORE_APPROVE: Score(799) >= 655"
+        ],
+        "adverse_action_reasons": []
+      }
+    }
+  },
+  {
+    "case_id": "CASE_02_BORDERLINE",
+    "case_name": "灰色临界借款人 (小微企业用途需复核、评分临界)",
+    "decision_result": {
+      "decision": "MANUAL_REVIEW",
+      "decision_timestamp": "2026-08-16 21:09:24",
+      "latency_ms": 14.19,
+      "scorecard": {
+        "score": 746,
+        "base_points": 758,
+        "feature_points": -12
+      },
+      "risk_assessment": {
+        "basel_rating": "D",
+        "calibrated_pd": 42.01,
+        "predicted_lgd": 59.83,
+        "predicted_ead_rate": 71.23,
+        "expected_loss_dollar": 2685.93,
+        "expected_loss_rate": 17.91
+      },
+      "commercial_terms": {
+        "requested_amount": 15000.0,
+        "approved_limit": 2800.0,
+        "approved_apr_pct": 24.0
+      },
+      "compliance_audit": {
+        "hit_policy_rules": [
+          "REVIEW_RULE: 小微商业用途借款人工复核流水真实性"
+        ],
+        "adverse_action_reasons": []
+      }
+    }
+  },
+  {
+    "case_id": "CASE_03_SUBPRIME_REJECT",
+    "case_name": "高危硬卡拒贷借款人 (DTI>40%、多次征信开户、低分)",
+    "decision_result": {
+      "decision": "AUTO_DECLINE",
+      "decision_timestamp": "2026-08-16 21:09:24",
+      "latency_ms": 16.67,
+      "scorecard": {
+        "score": 701,
+        "base_points": 758,
+        "feature_points": -57
+      },
+      "risk_assessment": {
+        "basel_rating": "D",
+        "calibrated_pd": 75.0,
+        "predicted_lgd": 79.66,
+        "predicted_ead_rate": 87.63,
+        "expected_loss_dollar": 10470.68,
+        "expected_loss_rate": 52.35
+      },
+      "commercial_terms": {
+        "requested_amount": 20000.0,
+        "approved_limit": 0.0,
+        "approved_apr_pct": 0.0
+      },
+      "compliance_audit": {
+        "hit_policy_rules": [
+          "HARD_REJECT: DTI(43.5%) > 40.0%",
+          "HARD_REJECT: FICO(630) < 660",
+          "HARD_REJECT: 24M_Acc_Open(9) > 8"
+        ],
+        "adverse_action_reasons": [
+          {
+            "rank": 1,
+            "reason_code": "RC01",
+            "title": "申请贷款期限过长",
+            "points_lost": 28,
+            "actual_points": -19,
+            "max_points": 9,
+            "input_value": " 60 months",
+            "regulatory_description": "申请借款期限较长 (如60个月)，跨周期风险敞口过大。",
+            "improvement_advice": "建议申请较短借款周期 (如36个月或更短)，以提高审批通过几率。"
+          },
+          {
+            "rank": 2,
+            "reason_code": "RC02",
+            "title": "人行/FICO信用基准分偏低",
+            "points_lost": 26,
+            "actual_points": -5,
+            "max_points": 21,
+            "input_value": "630.0",
+            "regulatory_description": "征信系统基础信用评分未达到优质客群准入门槛。",
+            "improvement_advice": "建议按时足额归还名下信用卡及各项贷款，避免产生逾期记录，积累良好信用历史。"
+          },
+          {
+            "rank": 3,
+            "reason_code": "RC03",
+            "title": "总借款金额占年收入比例过高",
+            "points_lost": 19,
+            "actual_points": -9,
+            "max_points": 10,
+            "input_value": "0.625",
+            "regulatory_description": "申请贷款本金相对于借款人年收入杠杆率偏高，偿还全部本金压力较大。",
+            "improvement_advice": "建议降低申请借款金额，或补充共同借款人及其他家庭收入证明材料。"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,4 @@
+# 此目录存放 LendingClub 原始数据文件
+# 数据文件不提交到 Git（已在 .gitignore 中配置）
+# 请从 Kaggle 下载数据后放到此目录：
+# https://www.kaggle.com/datasets/wordsforthewise/lending-club

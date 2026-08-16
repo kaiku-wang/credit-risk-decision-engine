@@ -1,0 +1,25 @@
+﻿特征名称,特征类型,CSI稳定性指标,稳定性状态,监控建议与SOP动作
+revol_util,连续数值型,0.1881,[WARNING] 轻度漂移预警,重点观察，抽检客群画像
+percent_bc_gt_75,连续数值型,0.1867,[WARNING] 轻度漂移预警,重点观察，抽检客群画像
+bc_open_to_buy,连续数值型,0.1317,[WARNING] 轻度漂移预警,重点观察，抽检客群画像
+num_actv_rev_tl,连续数值型,0.06,[STABLE] 正常稳定,无需干预，维持运行
+mo_sin_old_rev_tl_op,连续数值型,0.0567,[STABLE] 正常稳定,无需干预，维持运行
+purpose,离散类别型,0.0561,[STABLE] 正常稳定,无需干预，维持运行
+loan_to_income,连续数值型,0.0485,[STABLE] 正常稳定,无需干预，维持运行
+fico_range_low,连续数值型,0.0395,[STABLE] 正常稳定,无需干预，维持运行
+loan_amnt,连续数值型,0.0367,[STABLE] 正常稳定,无需干预，维持运行
+acc_open_past_24mths,连续数值型,0.031,[STABLE] 正常稳定,无需干预，维持运行
+active_bc_to_total_bc_ratio,连续数值型,0.0283,[STABLE] 正常稳定,无需干预，维持运行
+verification_status,离散类别型,0.0278,[STABLE] 正常稳定,无需干预，维持运行
+total_rev_hi_lim,连续数值型,0.0229,[STABLE] 正常稳定,无需干预，维持运行
+inq_last_6mths,连续数值型,0.014,[STABLE] 正常稳定,无需干预，维持运行
+annual_inc,连续数值型,0.0107,[STABLE] 正常稳定,无需干预，维持运行
+mths_since_recent_bc,连续数值型,0.0103,[STABLE] 正常稳定,无需干预，维持运行
+home_ownership,离散类别型,0.0103,[STABLE] 正常稳定,无需干预，维持运行
+dti,连续数值型,0.0092,[STABLE] 正常稳定,无需干预，维持运行
+avg_cur_bal,连续数值型,0.0084,[STABLE] 正常稳定,无需干预，维持运行
+mort_to_total_acc_ratio,连续数值型,0.0047,[STABLE] 正常稳定,无需干预，维持运行
+mo_sin_rcnt_tl,连续数值型,0.0034,[STABLE] 正常稳定,无需干预，维持运行
+mths_since_recent_inq,连续数值型,0.0027,[STABLE] 正常稳定,无需干预，维持运行
+mo_sin_rcnt_rev_tl_op,连续数值型,0.0008,[STABLE] 正常稳定,无需干预，维持运行
+term,离散类别型,0.0001,[STABLE] 正常稳定,无需干预，维持运行

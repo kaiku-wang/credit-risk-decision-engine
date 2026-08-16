@@ -1,0 +1,1059 @@
+[
+  {
+    "col": "id",
+    "status": "DROPPED",
+    "reason": "无意义标识符或自由文本",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "member_id",
+    "status": "DROPPED",
+    "reason": "全空列 (100% 缺失)，无信息量",
+    "dtype": "float64",
+    "missing_pct": 100.0
+  },
+  {
+    "col": "loan_amnt",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "funded_amnt",
+    "status": "DROPPED",
+    "reason": "内生性变量/平台审批产物（非借款人原始资质，系平台审核/定价结果）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "funded_amnt_inv",
+    "status": "DROPPED",
+    "reason": "内生性变量/平台审批产物（非借款人原始资质，系平台审核/定价结果）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "term",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "int_rate",
+    "status": "DROPPED",
+    "reason": "内生性变量/平台审批产物（非借款人原始资质，系平台审核/定价结果）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "installment",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "grade",
+    "status": "DROPPED",
+    "reason": "内生性变量/平台审批产物（非借款人原始资质，系平台审核/定价结果）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "sub_grade",
+    "status": "DROPPED",
+    "reason": "内生性变量/平台审批产物（非借款人原始资质，系平台审核/定价结果）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "emp_title",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 7.39
+  },
+  {
+    "col": "emp_length",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 6.5
+  },
+  {
+    "col": "home_ownership",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "annual_inc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "verification_status",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "issue_d",
+    "status": "KEPT",
+    "reason": "放款时间（用于样本时间切分 Train/OOT，不直接作为特征）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "loan_status",
+    "status": "KEPT",
+    "reason": "目标变量（Y标签，Step 5 提取后不入特征池）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "pymnt_plan",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "url",
+    "status": "DROPPED",
+    "reason": "无意义标识符或自由文本",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "desc",
+    "status": "DROPPED",
+    "reason": "无意义标识符或自由文本",
+    "dtype": "str",
+    "missing_pct": 94.42
+  },
+  {
+    "col": "purpose",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "title",
+    "status": "DROPPED",
+    "reason": "无意义标识符或自由文本",
+    "dtype": "str",
+    "missing_pct": 1.03
+  },
+  {
+    "col": "zip_code",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "addr_state",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "dti",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.08
+  },
+  {
+    "col": "delinq_2yrs",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "earliest_cr_line",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "fico_range_low",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "fico_range_high",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "inq_last_6mths",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "mths_since_last_delinq",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 51.25
+  },
+  {
+    "col": "mths_since_last_record",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 84.11
+  },
+  {
+    "col": "open_acc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "pub_rec",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "revol_bal",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "revol_util",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.08
+  },
+  {
+    "col": "total_acc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "initial_list_status",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "out_prncp",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "out_prncp_inv",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "total_pymnt",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "total_pymnt_inv",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "total_rec_prncp",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "total_rec_int",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "total_rec_late_fee",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "recoveries",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "collection_recovery_fee",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "last_pymnt_d",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "str",
+    "missing_pct": 0.11
+  },
+  {
+    "col": "last_pymnt_amnt",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "next_pymnt_d",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "str",
+    "missing_pct": 59.51
+  },
+  {
+    "col": "last_credit_pull_d",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "last_fico_range_high",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "last_fico_range_low",
+    "status": "DROPPED",
+    "reason": "贷后表现变量（放款后还款/逾期/催收行为，T0申请审批时刻不可知）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "collections_12_mths_ex_med",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.01
+  },
+  {
+    "col": "mths_since_last_major_derog",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 74.31
+  },
+  {
+    "col": "policy_code",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "application_type",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "annual_inc_joint",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 94.66
+  },
+  {
+    "col": "dti_joint",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 94.66
+  },
+  {
+    "col": "verification_status_joint",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 94.88
+  },
+  {
+    "col": "acc_now_delinq",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "tot_coll_amt",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "tot_cur_bal",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "open_acc_6m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "open_act_il",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "open_il_12m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "open_il_24m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "mths_since_rcnt_il",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 40.25
+  },
+  {
+    "col": "total_bal_il",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "il_util",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 47.28
+  },
+  {
+    "col": "open_rv_12m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "open_rv_24m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "max_bal_bc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "all_util",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.32
+  },
+  {
+    "col": "total_rev_hi_lim",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "inq_fi",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "total_cu_tl",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "inq_last_12m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 38.31
+  },
+  {
+    "col": "acc_open_past_24mths",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 2.21
+  },
+  {
+    "col": "avg_cur_bal",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "bc_open_to_buy",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.32
+  },
+  {
+    "col": "bc_util",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.37
+  },
+  {
+    "col": "chargeoff_within_12_mths",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.01
+  },
+  {
+    "col": "delinq_amnt",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "mo_sin_old_il_acct",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 6.15
+  },
+  {
+    "col": "mo_sin_old_rev_tl_op",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "mo_sin_rcnt_rev_tl_op",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "mo_sin_rcnt_tl",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "mort_acc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 2.21
+  },
+  {
+    "col": "mths_since_recent_bc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.25
+  },
+  {
+    "col": "mths_since_recent_bc_dlq",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 77.01
+  },
+  {
+    "col": "mths_since_recent_inq",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 13.07
+  },
+  {
+    "col": "mths_since_recent_revol_delinq",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 67.25
+  },
+  {
+    "col": "num_accts_ever_120_pd",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_actv_bc_tl",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_actv_rev_tl",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_bc_sats",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 2.59
+  },
+  {
+    "col": "num_bc_tl",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_il_tl",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_op_rev_tl",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_rev_accts",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_rev_tl_bal_gt_0",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_sats",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 2.59
+  },
+  {
+    "col": "num_tl_120dpd_2m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 6.8
+  },
+  {
+    "col": "num_tl_30dpd",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_tl_90g_dpd_24m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "num_tl_op_past_12m",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "pct_tl_nvr_dlq",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.12
+  },
+  {
+    "col": "percent_bc_gt_75",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.34
+  },
+  {
+    "col": "pub_rec_bankruptcies",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.06
+  },
+  {
+    "col": "tax_liens",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 0.01
+  },
+  {
+    "col": "tot_hi_cred_lim",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "total_bal_ex_mort",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 2.21
+  },
+  {
+    "col": "total_bc_limit",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 2.21
+  },
+  {
+    "col": "total_il_high_credit_limit",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 3.11
+  },
+  {
+    "col": "revol_bal_joint",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_fico_range_low",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_fico_range_high",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_earliest_cr_line",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_inq_last_6mths",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_mort_acc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_open_acc",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_revol_util",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.3
+  },
+  {
+    "col": "sec_app_open_act_il",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_num_rev_accts",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_chargeoff_within_12_mths",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_collections_12_mths_ex_med",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 95.22
+  },
+  {
+    "col": "sec_app_mths_since_last_major_derog",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "float64",
+    "missing_pct": 98.41
+  },
+  {
+    "col": "hardship_flag",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "hardship_type",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_reason",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_status",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "deferral_term",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_amount",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_start_date",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_end_date",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "payment_plan_start_date",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_length",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_dpd",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_loan_status",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "orig_projected_additional_accrued_interest",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 99.62
+  },
+  {
+    "col": "hardship_payoff_balance_amount",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "hardship_last_payment_amount",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 99.52
+  },
+  {
+    "col": "disbursement_method",
+    "status": "KEPT",
+    "reason": "贷前可用特征（基本信息 / 申请信息 / 征信历史）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "debt_settlement_flag",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 0.0
+  },
+  {
+    "col": "debt_settlement_flag_date",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 98.49
+  },
+  {
+    "col": "settlement_status",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 98.49
+  },
+  {
+    "col": "settlement_date",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "str",
+    "missing_pct": 98.49
+  },
+  {
+    "col": "settlement_amount",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 98.49
+  },
+  {
+    "col": "settlement_percentage",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 98.49
+  },
+  {
+    "col": "settlement_term",
+    "status": "DROPPED",
+    "reason": "贷后困难救济/债务重组衍生变量（仅逾期违约客户产生，存在极强后向标签泄露）",
+    "dtype": "float64",
+    "missing_pct": 98.49
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "woe_feature": "term_woe",
+    "raw_feature": "term",
+    "iv": 0.2394
+  },
+  {
+    "woe_feature": "fico_range_low_woe",
+    "raw_feature": "fico_range_low",
+    "iv": 0.1329
+  },
+  {
+    "woe_feature": "loan_to_income_woe",
+    "raw_feature": "loan_to_income",
+    "iv": 0.1253
+  },
+  {
+    "woe_feature": "dti_woe",
+    "raw_feature": "dti",
+    "iv": 0.0791
+  },
+  {
+    "woe_feature": "acc_open_past_24mths_woe",
+    "raw_feature": "acc_open_past_24mths",
+    "iv": 0.0757
+  },
+  {
+    "woe_feature": "bc_open_to_buy_woe",
+    "raw_feature": "bc_open_to_buy",
+    "iv": 0.0624
+  },
+  {
+    "woe_feature": "verification_status_woe",
+    "raw_feature": "verification_status",
+    "iv": 0.0535
+  },
+  {
+    "woe_feature": "avg_cur_bal_woe",
+    "raw_feature": "avg_cur_bal",
+    "iv": 0.0486
+  },
+  {
+    "woe_feature": "mo_sin_rcnt_tl_woe",
+    "raw_feature": "mo_sin_rcnt_tl",
+    "iv": 0.0407
+  },
+  {
+    "woe_feature": "mort_to_total_acc_ratio_woe",
+    "raw_feature": "mort_to_total_acc_ratio",
+    "iv": 0.0376
+  },
+  {
+    "woe_feature": "annual_inc_woe",
+    "raw_feature": "annual_inc",
+    "iv": 0.0358
+  },
+  {
+    "woe_feature": "loan_amnt_woe",
+    "raw_feature": "loan_amnt",
+    "iv": 0.0346
+  },
+  {
+    "woe_feature": "percent_bc_gt_75_woe",
+    "raw_feature": "percent_bc_gt_75",
+    "iv": 0.0333
+  },
+  {
+    "woe_feature": "total_rev_hi_lim_woe",
+    "raw_feature": "total_rev_hi_lim",
+    "iv": 0.0332
+  },
+  {
+    "woe_feature": "mo_sin_rcnt_rev_tl_op_woe",
+    "raw_feature": "mo_sin_rcnt_rev_tl_op",
+    "iv": 0.0305
+  },
+  {
+    "woe_feature": "mths_since_recent_inq_woe",
+    "raw_feature": "mths_since_recent_inq",
+    "iv": 0.0305
+  },
+  {
+    "woe_feature": "mths_since_recent_bc_woe",
+    "raw_feature": "mths_since_recent_bc",
+    "iv": 0.0302
+  },
+  {
+    "woe_feature": "revol_util_woe",
+    "raw_feature": "revol_util",
+    "iv": 0.0271
+  },
+  {
+    "woe_feature": "num_actv_rev_tl_woe",
+    "raw_feature": "num_actv_rev_tl",
+    "iv": 0.027
+  },
+  {
+    "woe_feature": "mo_sin_old_rev_tl_op_woe",
+    "raw_feature": "mo_sin_old_rev_tl_op",
+    "iv": 0.0265
+  },
+  {
+    "woe_feature": "home_ownership_woe",
+    "raw_feature": "home_ownership",
+    "iv": 0.0234
+  },
+  {
+    "woe_feature": "inq_last_6mths_woe",
+    "raw_feature": "inq_last_6mths",
+    "iv": 0.0218
+  },
+  {
+    "woe_feature": "purpose_woe",
+    "raw_feature": "purpose",
+    "iv": 0.0205
+  },
+  {
+    "woe_feature": "active_bc_to_total_bc_ratio_woe",
+    "raw_feature": "active_bc_to_total_bc_ratio",
+    "iv": 0.0201
+  }
+]

@@ -1,0 +1,110 @@
+# 信贷风险决策引擎 - 配置文件
+
+# 1. 项目基础配置
+project:
+  name: "credit-risk-decision-engine"   # 项目名称
+  version: "0.1.0"                        # 项目版本
+  random_seed: 42                         # 全局随机种子（保证实验可复现）
+
+# 2. 数据路径配置
+data:
+  raw_path: "data/raw/accepted_2007_to_2018Q4.csv"   # 原始数据文件路径（LendingClub 已批准贷款数据）
+  processed_dir: "data/processed"        # 处理后数据存储目录
+
+# 3. 样本定义与切分配置（基于 LendingClub 数据集）
+sample:
+  # 坏客户状态定义 — 对应 LendingClub 的 loan_status 字段
+  bad_label_statuses:
+    - "Charged Off"                       # 核销（确认违约）
+    - "Default"                           # 违约
+  # 好客户状态定义
+  good_label_statuses:
+    - "Fully Paid"                        # 已全额还清
+  # 排除样本状态（尚未有明确结果的贷款，不参与建模）
+  exclude_statuses:
+    - "Current"                           # 正在还款中（尚未到期）
+    - "In Grace Period"                   # 宽限期内
+    - "Late (16-30 days)"                 # 短期逾期（灰色地带）
+    - "Late (31-120 days)"                # 中期逾期（灰色地带，可选纳入坏客户）
+    - "Issued"                            # 刚发放
+  # 时间序列切分节点 — 按 LendingClub 数据的 issue_d（放款日期）进行切分
+  # 训练集：2007-01 至 2015-12（覆盖多个经济周期）
+  # 验证集：2016-01 至 2016-12（In-Time 验证）
+  # 测试集：2017-01 至 2018-12（OOT 跨时间验证，检验模型在未来数据上的稳定性）
+  train_end_date: "2015-12-31"            # 训练集截止日期
+  valid_end_date: "2016-12-31"            # 验证集截止日期
+  test_end_date: "2018-12-31"             # 测试集/OOT 截止日期
+
+# 4. 特征工程与筛选门限
+features:
+  iv_threshold: 0.02                      # 信息值 (IV) 筛选门限（低于 0.02 认为无预测能力）
+  correlation_threshold: 0.7              # 特征相关性截断阈值（Pearson/Spearman 相关系数大于 0.7 剔除高相关特征）
+  vif_threshold: 10                       # 方差膨胀因子 (VIF) 门限（大于 10 判定存在严重多重共线性）
+  min_bin_pct: 0.05                       # 分箱单箱最小样本占比（不低于 5%）
+  max_n_bins: 7                           # 单特征最大分箱数
+
+# 5. 模型参数配置
+model:
+  # 逻辑回归评分卡模型配置
+  scorecard:
+    base_score: 600                       # 基准分 (Base Score)
+    base_odds: 50                         # 基准 Odds (好坏比好/坏比率，即 50:1)
+    pdo: 20                               # 点数翻倍距 (Points to Double the Odds)
+    regularization: "l2"                  # 正则化类型 (l1 / l2)
+    C: 1.0                                # 正则化强度倒数
+
+  # LightGBM 梯度提升树模型配置
+  lgbm:
+    n_estimators: 500                     # 树的最大棵数
+    max_depth: 6                          # 树的最大深度
+    learning_rate: 0.05                   # 学习率
+    num_leaves: 31                        # 叶子节点数
+    min_child_samples: 50                 # 叶子节点最小样本数
+    scale_pos_weight: "auto"              # 正负样本不平衡权重比例（auto 或具体浮点数）
+    reg_lambda: 1.0                       # L2 正则化系数
+
+  # XGBoost 梯度提升树模型配置
+  xgb:
+    n_estimators: 500                     # 树的最大棵数
+    max_depth: 6                          # 树的最大深度
+    learning_rate: 0.05                   # 学习率
+    subsample: 0.8                        # 样本采样比例
+    colsample_bytree: 0.8                 # 特征列采样比例
+    scale_pos_weight: 1.0                 # 正样本权重加权比例
+    reg_lambda: 1.0                       # L2 正则化系数
+
+  # CatBoost 梯度提升树模型配置
+  catboost:
+    iterations: 500                       # 最大迭代次数
+    depth: 6                              # 树深度
+    learning_rate: 0.05                   # 学习率
+    l2_leaf_reg: 3.0                      # L2 规则化系数
+    verbose: 100                          # 日志打印间隔次数
+
+# 6. 风控决策策略门限
+strategy:
+  approval_threshold: 760                 # 基础自动通过分数线（信用分 >= 760 自动通过）
+  rejection_threshold: 500                # 基础自动拒绝分数线（信用分 < 500 自动拒绝，介于 500-600 人工审核）
+  
+  # 不同的风险偏好下的截止分段策略配置
+  conservative:
+    approve_score: 650                    # 保守策略：通过线
+    reject_score: 550                     # 保守策略：拒绝线
+  balanced:
+    approve_score: 600                    # 平衡策略：通过线
+    reject_score: 500                     # 平衡策略：拒绝线
+  aggressive:
+    approve_score: 550                    # 激进策略：通过线
+    reject_score: 450                     # 激进策略：拒绝线
+
+# 7. 模型监控阈值配置
+monitoring:
+  psi_stable: 0.1                         # 群体稳定性指数 (PSI) 稳定阈值（< 0.1 表现稳定）
+  psi_warning: 0.25                       # PSI 预警阈值（0.1 <= PSI < 0.25 较小变动，>= 0.25 需重新训练/调整）
+
+# 8. 模型产物与报告输出目录路径配置
+paths:
+  models_dir: "artifacts/models"          # 模型文件持久化存储目录
+  reports_dir: "artifacts/reports"        # 分析报告存储目录
+  figures_dir: "artifacts/figures"        # 可视化图表导出目录
+  logs_dir: "logs"                        # 日志文件目录

@@ -1,0 +1,59 @@
+# ==========================================
+# 信贷风险决策引擎 - Git 忽略规则文件 (.gitignore)
+# ==========================================
+
+# 1. Python 编译文件与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 2. 虚拟环境与依赖管理
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 3. 原始风控大数据与衍生大文件 (严禁上传超大原始数据)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.parquet
+*.feather
+*.h5
+
+# 4. 运行时临时文件与日志
+logs/*
+!logs/.gitkeep
+catboost_info/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# 5. IDE 与操作系统生成文件
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
